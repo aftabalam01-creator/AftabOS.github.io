@@ -626,27 +626,11 @@ html[dir="rtl"] .mobile-menu { transform: translateX(-105%); }
 .chip-on { background: rgba(229,153,43,.22); color: var(--saffron-ink); }
 .chip-ok { background: rgba(46,160,90,.15); color: #1E6B3E; }
 
-.mock-bc { --bc: #7A6352; --bc-ink: #3E2F24; }
-.mock-bc .mock-body { gap: .65rem; padding-bottom: 0; }
-.bc-head { display: flex; align-items: center; gap: .45rem; }
-.bc-head img { width: 22px; height: 22px; object-fit: contain; }
-.bc-head b { font-family: var(--font-display); font-weight: 800; font-size: .95rem; letter-spacing: -.03em; color: var(--bc-ink); }
-.bc-btn { margin-inline-start: auto; background: var(--bc); color: #fff; font-size: .62rem; font-weight: 700; padding: .35rem .6rem; border-radius: 7px; white-space: nowrap; }
-.bc-hero { text-align: center; padding-block: .2rem; }
-.bc-hero b { display: block; font-family: var(--font-display); font-weight: 800; font-size: 1.05rem; letter-spacing: -.03em; color: var(--bc-ink); }
-.bc-hero span { font-size: .58rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
-.bc-cats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; }
-.bc-cat { background: #fff; border: 1px solid rgba(27,26,23,.08); border-radius: 9px; padding: .5rem .3rem; display: grid; justify-items: center; gap: .3rem; }
-.bc-cat span { width: 26px; height: 26px; border-radius: 7px; background: #F5F1EC; color: var(--bc); display: grid; place-items: center; }
-.bc-cat svg { width: 15px; height: 15px; }
-.bc-cat b { font-size: .62rem; font-weight: 600; color: var(--ink); }
-.bc-req { display: flex; align-items: center; gap: .55rem; background: var(--bc); color: #fff; border-radius: 9px; padding: .55rem .65rem; }
-.bc-req svg { width: 18px; height: 18px; flex: none; opacity: .9; }
-.bc-req b { display: block; font-size: .72rem; }
-.bc-req span { font-size: .6rem; opacity: .8; }
-.bc-nav { display: flex; justify-content: space-around; align-items: center; border-top: 1px solid rgba(27,26,23,.08); margin-inline: -.9rem; padding: .5rem .4rem .55rem; font-size: .55rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
-.bc-nav .on { color: var(--bc); }
-.bc-plus { width: 22px; height: 22px; border-radius: 50%; border: 1px solid rgba(27,26,23,.15); display: grid; place-items: center; font-size: .9rem; letter-spacing: 0; color: var(--ink-3); }
+.bc-cats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; }
+.bc-cat { background: var(--cream); border-radius: 8px; padding: .65rem .4rem .55rem; display: grid; justify-items: center; gap: .35rem; }
+.bc-cat svg { width: 20px; height: 20px; color: var(--saffron-ink); }
+.bc-cat span { font-size: .68rem; font-weight: 600; color: var(--ink-2); }
+.mock-bc .mock-list li { grid-template-columns: 1fr auto; }
 
 .mock-route {
   position: relative;
