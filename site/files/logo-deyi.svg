@@ -1,0 +1,76 @@
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="gear-clip">
+      <path d="M 104,18 L 136,18 L 140,32 A 90,90 0 0,1 168,44 L 181,36 L 204,59 L 196,72 A 90,90 0 0,1 208,100 L 222,104 L 222,136 L 208,140 A 90,90 0 0,1 196,168 L 204,181 L 181,204 L 168,196 A 90,90 0 0,1 140,208 L 136,222 L 104,222 L 100,208 A 90,90 0 0,1 72,196 L 59,204 L 36,181 L 44,168 A 90,90 0 0,1 32,140 L 18,136 L 18,104 L 32,100 A 90,90 0 0,1 44,72 L 36,59 L 59,36 L 72,44 A 90,90 0 0,1 100,32 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#gear-clip)">
+    <!-- Top Navy (Airplane) -->
+    <path d="M 120,120 L 34,34 A 115,115 0 0,1 206,34 Z" fill="#15284F"/>
+    <!-- Left Ocean Blue (Cargo Ship) -->
+    <path d="M 120,120 L 34,206 A 115,115 0 0,1 34,34 Z" fill="#0284C7"/>
+    <!-- Right Amber (Train) -->
+    <path d="M 120,120 L 206,34 A 115,115 0 0,1 206,206 Z" fill="#F59E0B"/>
+    <!-- Bottom Lime Green (Truck) -->
+    <path d="M 120,120 L 206,206 A 115,115 0 0,1 34,206 Z" fill="#7CB342"/>
+    
+    <!-- Puzzle Interlocking Tabs -->
+    <circle cx="160" cy="80" r="11" fill="#15284F" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="80" cy="80" r="11" fill="#0284C7" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="80" cy="160" r="11" fill="#7CB342" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="160" cy="160" r="11" fill="#F59E0B" stroke="#FFFFFF" stroke-width="3"/>
+
+    <!-- White Dividing Lines -->
+    <line x1="28" y1="28" x2="110" y2="110" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="130" y1="130" x2="212" y2="212" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="212" y1="28" x2="130" y2="110" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="110" y1="130" x2="28" y2="212" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="120" cy="120" r="8" fill="#FFFFFF"/>
+
+    <!-- Airplane -->
+    <g transform="translate(120, 68) scale(1.15)">
+      <path d="M 0,-30 C 2.5,-30 4,-24 4,-12 L 26,0 L 26,5 L 4,2 L 4,14 L 12,20 L 12,24 L 0,22 L -12,24 L -12,20 L -4,14 L -4,2 L -26,5 L -26,0 L -4,-12 C -4,-24 -2.5,-30 0,-30 Z" fill="#FFFFFF"/>
+    </g>
+
+    <!-- Cargo Ship -->
+    <g transform="translate(68, 120) scale(1.05)">
+      <rect x="-24" y="-12" width="7" height="6" fill="#FFFFFF" rx="0.5"/>
+      <rect x="-15" y="-12" width="7" height="6" fill="#FFFFFF" rx="0.5"/>
+      <rect x="-6" y="-12" width="7" height="6" fill="#FFFFFF" rx="0.5"/>
+      <rect x="3" y="-12" width="7" height="6" fill="#FFFFFF" rx="0.5"/>
+      <rect x="-20" y="-19" width="7" height="6" fill="#FFFFFF" rx="0.5"/>
+      <rect x="-11" y="-19" width="7" height="6" fill="#FFFFFF" rx="0.5"/>
+      <path d="M 12,-4 L 12,-20 L 19,-20 L 19,-4 Z" fill="#FFFFFF"/>
+      <path d="M -28,-4 L 23,-4 L 16,5 L -22,5 Z" fill="#FFFFFF"/>
+      <path d="M -30,8 Q -24,5 -18,8 T -6,8 T 6,8 T 18,8 T 28,8" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      <path d="M -26,13 Q -20,10 -14,13 T -2,13 T 10,13 T 22,13" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none"/>
+    </g>
+
+    <!-- Train -->
+    <g transform="translate(172, 120) scale(1.1)">
+      <rect x="-14" y="-20" width="28" height="30" rx="6" fill="#FFFFFF"/>
+      <rect x="-10" y="-16" width="20" height="10" rx="2" fill="#F59E0B"/>
+      <circle cx="-7" cy="1" r="2.5" fill="#F59E0B"/>
+      <circle cx="7" cy="1" r="2.5" fill="#F59E0B"/>
+      <rect x="-12" y="6" width="24" height="3" rx="1" fill="#F59E0B"/>
+      <line x1="-18" y1="13" x2="18" y2="13" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="-12" y1="16" x2="-8" y2="13" stroke="#FFFFFF" stroke-width="2"/>
+      <line x1="-2" y1="16" x2="2" y2="13" stroke="#FFFFFF" stroke-width="2"/>
+      <line x1="8" y1="16" x2="12" y2="13" stroke="#FFFFFF" stroke-width="2"/>
+      <path d="M -5,-20 L 0,-24 L 5,-20" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round"/>
+    </g>
+
+    <!-- Truck -->
+    <g transform="translate(120, 172) scale(1.1)">
+      <rect x="-24" y="-15" width="26" height="19" rx="1" fill="#FFFFFF"/>
+      <path d="M 3,-10 L 12,-10 L 19,-2 L 19,4 L 3,4 Z" fill="#FFFFFF"/>
+      <path d="M 6,-8 L 11,-8 L 16,-2 L 6,-2 Z" fill="#7CB342"/>
+      <rect x="-24" y="4" width="43" height="2" fill="#FFFFFF"/>
+      <circle cx="-13" cy="7" r="4.5" fill="#FFFFFF"/>
+      <circle cx="-13" cy="7" r="2" fill="#7CB342"/>
+      <circle cx="13" cy="7" r="4.5" fill="#FFFFFF"/>
+      <circle cx="13" cy="7" r="2" fill="#7CB342"/>
+    </g>
+  </g>
+  <path d="M 104,18 L 136,18 L 140,32 A 90,90 0 0,1 168,44 L 181,36 L 204,59 L 196,72 A 90,90 0 0,1 208,100 L 222,104 L 222,136 L 208,140 A 90,90 0 0,1 196,168 L 204,181 L 181,204 L 168,196 A 90,90 0 0,1 140,208 L 136,222 L 104,222 L 100,208 A 90,90 0 0,1 72,196 L 59,204 L 36,181 L 44,168 A 90,90 0 0,1 32,140 L 18,136 L 18,104 L 32,100 A 90,90 0 0,1 44,72 L 36,59 L 59,36 L 72,44 A 90,90 0 0,1 100,32 Z" fill="none" stroke="#132746" stroke-width="3.5"/>
+</svg>

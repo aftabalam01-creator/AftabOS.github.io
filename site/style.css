@@ -521,6 +521,7 @@ html[dir="rtl"] .mobile-menu { transform: translateX(-105%); }
 .project:nth-child(even) .project-info { order: 2; }
 .project-top { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.5rem; }
 .project-logo { width: 56px; height: 56px; border-radius: 12px; object-fit: cover; box-shadow: 0 6px 20px -10px rgba(27,26,23,.4); }
+.project-logo-contain { object-fit: contain; padding: 5px; background: #fff; }
 .project h3 {
   font-size: clamp(1.8rem, 2.8vw, 2.5rem);
   font-stretch: 88%;
@@ -666,6 +667,16 @@ html[dir="rtl"] .mobile-menu { transform: translateX(-105%); }
 .mock-route .truck::after { content: ""; position: absolute; right: -6px; top: 2px; width: 6px; height: 7px; border-radius: 0 2px 2px 0; background: var(--saffron-ink); }
 @keyframes truck { 0% { left: 6%; } 45% { left: 48%; } 55% { left: 48%; } 100% { left: 84%; } }
 .mock-raz .mock-list li { grid-template-columns: 1fr auto auto; }
+
+.mock-units { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; }
+.unit { background: var(--cream); border-radius: 8px; padding: .6rem .7rem; border-top: 3px solid; min-width: 0; }
+.unit span { display: block; font-size: .64rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
+.unit b { display: block; font-family: var(--font-display); font-size: 1.15rem; font-weight: 800; letter-spacing: -.02em; margin-block: .15rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.unit em { font-style: normal; font-size: .66rem; color: var(--ink-3); }
+.u-trade   { border-color: #1F6FB5; }
+.u-fx      { border-color: var(--saffron); }
+.u-freight { border-color: #5BA544; }
+.mock-deyi .mock-list li { grid-template-columns: auto 1fr auto; }
 
 /* ── Why: pillars + founder (lapis) ────────────────────── */
 .pillars {
