@@ -500,7 +500,7 @@ html[dir="rtl"] .mobile-menu { transform: translateX(-105%); }
 .service-icon {
   width: 44px; height: 44px;
   color: var(--saffron-ink);
-  margin-bottom: auto;
+  flex: none;
 }
 .bento-card h3 { margin-top: 2.5rem; margin-bottom: .7rem; }
 .bento-card p { color: var(--ink-2); font-size: 1rem; line-height: 1.55; max-width: 44ch; }
@@ -884,7 +884,6 @@ html.no-io .reveal { opacity: 1; transform: none; }
 @media (max-width: 1024px) {
   .span-7, .span-5 { grid-column: span 6; }
   .span-4 { grid-column: span 6; }
-  .span-4:last-child { grid-column: span 12; }
   .testimonials { grid-template-columns: 1fr 1fr; }
   .testimonial:last-child { grid-column: span 2; }
   .pillars { grid-template-columns: 1fr; gap: 0; }
@@ -914,7 +913,7 @@ html.no-io .reveal { opacity: 1; transform: none; }
 @media (max-width: 600px) {
   body { font-size: 1rem; }
   section { padding-block: 4rem; }
-  .span-7, .span-5, .span-4, .span-4:last-child { grid-column: span 12; }
+  .span-7, .span-5, .span-4 { grid-column: span 12; }
   .bento-card { min-height: 0; padding: 1.5rem; }
   .bento-card h3 { margin-top: 1.6rem; }
   .testimonials { grid-template-columns: 1fr; }
