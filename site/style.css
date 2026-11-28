@@ -665,6 +665,8 @@ html[dir="rtl"] .mobile-menu { transform: translateX(-105%); }
 .u-fx      { border-color: var(--saffron); }
 .u-freight { border-color: #5BA544; }
 .mock-deyi .mock-list li { grid-template-columns: auto 1fr auto; }
+.tj-profit b { color: #1E6B3E; }
+.mock-tj .mock-list li { grid-template-columns: 1fr auto auto; }
 
 /* ── Why: pillars + founder (lapis) ────────────────────── */
 .pillars {
