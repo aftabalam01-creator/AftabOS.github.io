@@ -1,489 +1,501 @@
 'use strict';
 
 /* ══════════════════════════════════════
+   CONTACT
+══════════════════════════════════════ */
+const WA_NUMBER = '93770696076';
+
+/* ══════════════════════════════════════
    TRANSLATIONS
 ══════════════════════════════════════ */
 const T = {
   en: {
-    dir:'ltr', flag:'🇺🇸', code:'EN',
-    navServices:'Services', navWork:'Our Work', navAbout:'About', navContact:'Contact', navCta:'Contact Us',
-    heroEyebrow:'Software studio · Miami & Dubai', statProducts:'Live products', statLangs:'Languages we ship in', statCities:'Offices, Miami and Dubai', statFounded:'Founded',
-    heroHeadline:'We Build the Digital Infrastructure of Your Business',
-    heroSub:'We design and build custom software for businesses and companies: ERP systems, marketplaces, business and mobile apps, and professional websites, engineered to global standards.',
-    heroCta1:'Explore Our Work', heroCta2:'Get in Touch',
-    heroTrust:'Miami, Florida, USA', heroTrust2:'Dubai, UAE', heroTrust3:'Est. 2024',
-    scrollLabel:'Scroll',
-    servicesEyebrow:'Our Services', servicesHeading:'What We Build',
-    servicesSub:'If your business runs on it, we can build it. From a professional website to a full ERP, we design, build, launch, and support software tailored to how your company works.',
-    s1title:'ERP & Operations Systems', s1desc:'Custom ERP for trading, freight, logistics, and multi-business groups: procurement, inventory, accounting, and reporting in one system built around your operations.',
-    s2title:'Digital Marketplaces', s2desc:'Full-stack multilingual e-commerce platforms that connect buyers and sellers wherever they are. Built for scale, built for real users.',
-    s3title:'Professional Websites', s3desc:'Fast, multilingual websites and web applications for companies, restaurants, retailers, and service businesses, designed to win trust and convert visitors into customers.',
-    s4title:'AI-Powered Tools', s4desc:'Intelligent automation and AI-driven assistants that help businesses operate smarter. From WhatsApp knowledge agents to process automation.',
-    s5title:'Cybersecurity & Systems', s5desc:'Security audits, RLS policy design, and application hardening for digital businesses. We build secure systems from the ground up.',
-    s6title:'Business & Mobile Apps',
-    s6desc:'Shop management, point of sale, inventory, booking, and customer apps for phone and web, in the languages your team and customers actually use.',
-    workEyebrow:'Featured Work', workHeading:'Our Projects',
-    workSub:'Products we have designed, built, and launched, newest first.',
-    p1name:'Yagif', p1desc:'Full-stack parking management platform covering owner dashboards for multi-lot oversight, agent interfaces for day-to-day operations, and a customer app for booking and finding nearby parking in real time.', p1status:'Live',
-    p2name:'Baazar Chawk', p2desc:'A trilingual marketplace (English, Dari, Pashto) to buy, sell, and rent vehicles, property, electronics, jewelry, fashion, and services, with customer requests and a dedicated wholesale market for traders.', p2status:'Live',
-    p3name:'Rah-E-Abrishum Zhaman (RAZ)', p3desc:'Freight and logistics management system for a cross-border cargo operator running routes through China and Central Asia. Covers shipment tracking, warehouse operations, accounting, and staff interfaces in Dari and Pashto.', p3status:'Live',
-    p4name:'DEyi', p4desc:'Multi-business enterprise ERP that runs three operations on one platform: trade procurement, currency exchange, and freight forwarding between China and Central Asia, with shared accounting and reporting across every business unit.', p4status:'Live',
-    p5name:'Toujarat', p5desc:'Shop management app that puts a whole business on one screen: fast sales with bills sent on WhatsApp, stock across every warehouse, shop and vehicle, customer and supplier debts, imports at full landed cost, and real monthly profit. In Dari, Pashto, and English.', p5status:'Live',
-    whyEyebrow:'Why Choose Us', whyHeading:'The AftabOS Difference',
-    whySub:'American engineering discipline, paired with a real understanding of the markets our clients operate in.',
-    w1num:'01', w1title:'American-Trained Engineering', w1desc:'Founded and led by a U.S.-educated computer scientist, Honors, Summa Cum Laude, Barry University, Miami, trained to the standard of Silicon Valley and building for businesses worldwide.',
-    w2num:'02', w2title:'Built for Your Market', w2desc:'Every product is designed around your users, your languages, and your business realities. We ship in five languages and design for how people actually work.',
-    w3num:'03', w3title:'End-to-End Delivery', w3desc:'From system architecture and security audit to deployment and long-term support. We own the full lifecycle of every product we build.',
-    founderLabel:'About Our Founder', founderName:'Aftab Alam Masjidi', founderTitle:'Founder & Technical Lead',
-    founderBio:"Aftab Alam Masjidi founded AftabOS after completing a Bachelor of Science in Computer Science, Honors, Summa Cum Laude at Barry University in Miami, Florida, where he was awarded the Stamps Scholarship, the university's highest merit distinction. Trained in AI, cybersecurity, and full-stack systems engineering, Aftab builds enterprise-grade software for businesses that have long been underserved by modern technology, from freight operators to marketplaces. AftabOS operates from Miami and Dubai, combining American engineering discipline with deep knowledge of emerging markets.",
-    founderCred:'Stamps Scholar · Barry University Miami · Summa Cum Laude',
-    testEyebrow:'What Our Clients Say', testHeading:'Trusted by Growing Businesses',
-    testSub:'From freight networks and parking lots to restaurants and digital markets. Businesses trust AftabOS to build the software they run on every day.',
-    t1quote:'I handle the day-to-day at one of the lots. Before Yagif, everything was tracked on paper and it was easy to miss things or lose track of who paid. Now I can see all the bookings, which spots are taken, and manage payments from one screen. It genuinely makes the job simpler.',
-    t1name:'Hussain', t1role:'Parking Operations Agent, Yagif',
-    t2quote:"We move cargo through China and Kazakhstan every week, and keeping track of it all used to live in someone's head, not on paper. Aftab built us a system that tracks every shipment from the China warehouse to final delivery, handles our accounting, and works the way our staff actually think, in Dari and Pashto, not just English. Real, and it works.",
-    t2name:'Najeeb Zhaman', t2role:'Managing Director, Rah-e-Abrishum Zhaman (RAZ)',
-    t3quote:'We sell from a stall in a traditional bazaar and customers used to find us by asking around. With Baazar Chawk we are listed online in Dari and Pashto, people can see what we carry and message us before they even come. It brought buyers we never would have reached on our own.',
-    t3name:'Mahmood', t3role:'Bazaar Merchant, Baazar Chawk',
-    contactEyebrow:'Work With Us', contactHeading:'Ready to build something exceptional?',
-    contactSub:"Whether you need an ERP system, a digital marketplace, or a world-class business website. Let's talk. We work with clients in the United States, the Gulf, and internationally.",
-    fNameLabel:'Full Name', fNamePlaceholder:'Your full name',
-    fCompanyLabel:'Company Name', fCompanyPlaceholder:'Your company or organization',
-    fEmailLabel:'Email Address', fEmailPlaceholder:'you@company.com',
-    fPhoneLabel:'Phone / WhatsApp (Optional)', fPhonePlaceholder:'+93 or international number',
-    fServiceLabel:'Service Interested In', fServiceDefault:'Select a service...',
-    fService1:'ERP & Logistics System', fService2:'Digital Marketplace', fService3:'Business Website',
-    fService4:'AI Tools & Automation', fService5:'Cybersecurity & Systems', fService6:'Other / Not Sure',
-    fService7:'Business or Mobile App',
-    fMessageLabel:"Tell us what you're building", fMessagePlaceholder:'Describe your project, timeline, and any specific requirements...',
-    fSubmit:'Send via WhatsApp', fSuccessTitle:'Opening WhatsApp',
-    fSuccessMsg:"Thank you, {name}. WhatsApp is opening with your message pre-filled. Just hit send. We'll reply as soon as possible.",
-    fErrRequired:'This field is required', fErrEmail:'Please enter a valid email address', fErrService:'Please select a service',
-    contactInfoTitle:'Get in Touch Directly',
-    labelEmail:'Email', labelPhone:'Phone', labelWhatsApp:'WhatsApp', labelMiami:'Miami Office', labelDubai:'Dubai Office',
-    waNote:'Message us on WhatsApp. Please mention AftabOS.com in your first message',
-    responseNote:'Inquiries received via this website are typically responded to within 24 hours.',
-    waCtaEyebrow:'Preferred Contact', waCtaHeading:'The fastest way to reach us is WhatsApp',
-    waCtaSub:'A direct message is faster than a form. Most inquiries are answered the same day. Send us a message in English, Arabic, Dari, or Pashto.',
-    waCtaBtn:'Message us on WhatsApp', orContact:'or send an email enquiry below',
-    footerTagline:'Engineering the digital future of your business, from Miami to Dubai.',
-    footerNav:'Navigation', footerLocations:'Locations', footerCopy:'© 2026 AftabOS. All rights reserved.', footerLang:'Language',
+    dir: 'ltr', short: 'EN',
+    title: 'AftabOS: The software your business runs on',
+    navServices: 'Services', navWork: 'Work', navProcess: 'Process', navAbout: 'About', navContact: 'Contact', navCta: 'Start a project',
+    heroEyebrow: 'Software studio · Miami & Dubai',
+    heroH1a: 'We build the software', heroH1b: 'your business runs on.',
+    heroSub: 'ERP systems, marketplaces, business apps and websites, engineered to global standards and delivered in Dari, Pashto and English.',
+    heroCta1: 'Message us on WhatsApp', heroCta2: 'See our work',
+    heroBadgeL: 'Live in production', heroBadgeN: '5 products',
+    toastT: 'Bill #191 sent', toastS: 'WhatsApp · just now',
+    statProducts: 'Live products', statLangs: 'Languages we ship in', statCities: 'Offices, Miami and Dubai', statFounded: 'Founded',
+    p_tj: 'Toujarat', p_yg: 'Yagif', p_bc: 'Baazar Chawk',
+
+    svcEyebrow: 'What we build', svcH2a: 'If your business runs on it,', svcH2b: 'we can build it.',
+    svcSub: 'From a professional website to a full ERP, we design, build, launch and support software tailored to how your company works.',
+    s1t: 'ERP & operations systems', s1d: 'Procurement, inventory, accounting and reporting in one system built around your operations.',
+    s2t: 'Digital marketplaces', s2d: 'Multilingual platforms that connect buyers and sellers wherever they are. Built for scale.',
+    s3t: 'Business & mobile apps', s3d: 'Shop management, point of sale, booking and customer apps, in the languages your people use.',
+    s4t: 'Professional websites', s4d: 'Fast, multilingual websites designed to win trust and turn visitors into customers.',
+    s5t: 'AI-powered tools', s5d: 'WhatsApp assistants and automation that help your business run smarter.',
+    s6t: 'Cybersecurity & systems', s6d: 'Security audits and hardening. Secure systems, built in from the ground up.',
+
+    workEyebrow: 'Featured work', workH2a: 'Live products,', workH2b: 'used every day.', live: 'Live',
+    tjCat: 'Shop management app',
+    tjDesc: 'A whole shop on one screen: fast sales with bills on WhatsApp, stock in every warehouse, debts, landed costs and real monthly profit.',
+    tjF1: 'Bills on WhatsApp', tjF2: 'Every warehouse', tjF3: 'Debts & suppliers', tjF4: 'Real profit',
+    dyCat: 'Group ERP', dyDesc: 'Procurement, currency exchange and freight between China and Central Asia, on one platform.',
+    dyK1: 'Procurement', dyK2: 'Exchange', dyK3: 'Freight',
+    ygCat: 'Parking platform', ygDesc: 'Owner dashboards, agent tools and a customer app to find and book parking in real time.',
+    ygK1: 'Lots', ygK2: 'Spots', ygK3: 'Occupied',
+    bcCat: 'Marketplace', bcDesc: 'Buy, sell and rent vehicles, property, electronics and more, in English, Dari and Pashto.',
+    bcWholesale: 'Wholesale',
+    rzCat: 'Freight & logistics', rzDesc: 'Shipment tracking, warehouses and accounting for a cross-border cargo operator.',
+    rzS1: 'In transit', rzS2: 'Delivered',
+
+    procEyebrow: 'How we work', procH2a: 'From idea to launch,', procH2b: 'clearly.',
+    n1: '01', n2: '02', n3: '03', n4: '04',
+    st1t: 'Discover', st1d: 'A free consultation to understand your business and goals.',
+    st2t: 'Design', st2d: 'A clear plan, timeline and price, with screens you approve.',
+    st3t: 'Build', st3d: 'Engineered to global standards, with progress you can see weekly.',
+    st4t: 'Launch & support', st4d: 'We go live with you and stay for training, updates and support.',
+
+    whyEyebrow: 'The AftabOS difference',
+    whyH2a: 'American engineering discipline, with a real understanding of', whyH2b: 'your market.',
+    w1t: 'US-trained engineering', w1d: 'Built to the standard of leading American software companies: secure, fast and reliable.',
+    w2t: 'Built for your market', w2d: 'Designed around your users, your languages and how business really works here.',
+    w3t: 'End-to-end delivery', w3d: 'Architecture, security, launch and long-term support. We own the whole lifecycle.',
+
+    testEyebrow: 'What our clients say',
+    q1: '“AftabOS built us a system that tracks every shipment from the China warehouse to final delivery, in Dari and Pashto. It is real, and it works.”',
+    q1n: 'Najeeb Zhaman', q1r: 'Managing Director, RAZ',
+    q2: '“Before Yagif, everything was on paper. Now I see every booking, every free spot and every payment on one screen.”',
+    q2n: 'Hussain', q2r: 'Parking Operations Agent, Yagif',
+    q3: '“Customers used to find our stall by asking around. Now they see what we sell online and message us before they come.”',
+    q3n: 'Mahmood', q3r: 'Bazaar Merchant, Baazar Chawk',
+
+    ctaEyebrow: 'Free consultation', ctaH2a: 'Ready to build something', ctaH2b: 'exceptional?',
+    ctaSub: 'Tell us how your business works. Within 48 hours you get a clear plan, timeline and price, in Dari, Pashto or English.',
+    ctaWa: 'WhatsApp', ctaCall: 'Call us',
+    footLoc: 'Miami & Dubai', footCopy: '© 2026 AftabOS. All rights reserved.',
+    waMsg: 'Hello AftabOS, I found aftabos.com and would like to talk about a project for my business.',
+
+    /* phone mock-ups */
+    tjShop: 'Barakat Store', tjDate: 'Wednesday, 2 Dec 2026', tjLang: 'English',
+    tjStock: 'Stock value', tjWh: 'Warehouse', tjShops: 'Shops', tjSales: "Today's sales", tj1sale: '1 sale',
+    tjMonth: 'This month', tjProfit: 'Profit', tjOwe: 'Customers owe you', tj3c: '3 customers', tjYouOwe: 'You owe',
+    tjNew: 'New sale', tjGold: "Today's gold rate", tjUpd: 'Updated today, 08:13', tjChange: 'Change', tjK24: '24 karat', tjK22: '22 karat',
+    tjT1: 'Home', tjT2: 'Stock', tjT3: 'Sales', tjT4: 'Money', tjT5: 'Debts',
+    tjK21: '21 karat', tjK18: '18 karat', tjK14: '14 karat', tjRates: "Today's rates", tjUsd: '1 Dollar in Afghani',
+    bcExplore: 'Explore Mandawi', bcH1: 'Discover the Best Deals', bcH2: 'Across Afghanistan', bcTag: "Afghanistan's local business mediator",
+    bcC1: 'Vehicles', bcC2: 'Property', bcC3: 'Electronics', bcC4: 'Jewelry', bcC5: 'Fashion & Cosmetics', bcC6: 'Services',
+    bcReq: 'Customer Requests', bcReqSub: 'See what people want to buy, or post your own request.',
+    bcT1: 'Home', bcT2: 'Browse', bcT3: 'Sell', bcT4: 'Saved', bcT5: 'Menu',
+    bcRegT: 'Register Your Business', bcRegD: 'Get your own store page, manage listings, and reach thousands of customers across Afghanistan.', bcRegB: 'View Plans',
   },
 
   fa: {
-    dir:'rtl', flag:'🇦🇫', code:'دری',
-    navServices:'خدمات', navWork:'کارهای ما', navAbout:'درباره ما', navContact:'تماس', navCta:'تماس با ما',
-    heroEyebrow:'استودیوی نرم‌افزار · میامی و دبی', statProducts:'محصول فعال', statLangs:'زبان پشتیبانی‌شده', statCities:'دفتر، میامی و دبی', statFounded:'سال تأسیس',
-    heroHeadline:'ما زیرساخت دیجیتال کسب‌وکار شما را می‌سازیم',
-    heroSub:'ما نرم‌افزار سفارشی برای کسب‌وکارها و شرکت‌ها طراحی و می‌سازیم: سیستم‌های ERP، بازارهای دیجیتال، اپلیکیشن‌های تجاری و موبایل، و وب‌سایت‌های حرفه‌ای، با استانداردهای جهانی.',
-    heroCta1:'مشاهده کارهای ما', heroCta2:'تماس بگیرید',
-    heroTrust:'میامی، فلوریدا، آمریکا', heroTrust2:'دبی، امارات متحده عربی', heroTrust3:'تأسیس ۲۰۲۴',
-    scrollLabel:'پایین',
-    servicesEyebrow:'خدمات ما', servicesHeading:'چه می‌سازیم',
-    servicesSub:'اگر کسب‌وکار شما به آن نیاز دارد، ما می‌سازیم. از یک وب‌سایت حرفه‌ای تا یک سیستم ERP کامل، نرم‌افزاری مطابق شیوه کار شرکت شما طراحی، ساخته، راه‌اندازی و پشتیبانی می‌کنیم.',
-    s1title:'سیستم‌های ERP و عملیات', s1desc:'ERP سفارشی برای تجارت، باربری، لجستیک و گروه‌های چندکسب‌وکاره: تدارکات، اجناس، حسابداری و گزارش‌دهی در یک سیستم که بر اساس عملیات شما ساخته شده است.',
-    s2title:'بازارهای دیجیتال', s2desc:'پلتفرم‌های تجارت الکترونیک چندزبانه که خریداران و فروشندگان را در هر جایی به هم متصل می‌کنند. ساخته‌شده برای مقیاس، برای کاربران واقعی.',
-    s3title:'وب‌سایت‌های حرفه‌ای', s3desc:'وب‌سایت‌ها و برنامه‌های وب سریع و چندزبانه برای شرکت‌ها، رستوران‌ها، فروشگاه‌ها و شرکت‌های خدماتی، طراحی‌شده برای جلب اعتماد و تبدیل بازدیدکننده به مشتری.',
-    s4title:'ابزارهای هوش مصنوعی', s4desc:'اتوماسیون هوشمند و دستیارهای هوش مصنوعی که به کسب‌وکارها کمک می‌کنند هوشمندانه‌تر کار کنند. از دستیارهای دانش واتساپ تا اتوماسیون فرآیندها.',
-    s5title:'امنیت سایبری و سیستم‌ها', s5desc:'ممیزی امنیتی، طراحی سیاست RLS و سخت‌سازی برنامه‌ها برای کسب‌وکارهای دیجیتال. سیستم‌های ایمن را از پایه می‌سازیم.',
-    s6title:'اپلیکیشن‌های تجاری و موبایل',
-    s6desc:'اپلیکیشن‌های مدیریت دکان، فروش، اجناس، رزرو و مشتری برای موبایل و وب، به زبان‌هایی که تیم و مشتریان شما واقعاً استفاده می‌کنند.',
-    workEyebrow:'کارهای برجسته', workHeading:'پروژه‌های ما',
-    workSub:'محصولاتی که طراحی، ساخته و راه‌اندازی کرده‌ایم، از جدیدترین.',
-    p1name:'یاجیف', p1desc:'پلتفرم کامل مدیریت پارکینگ با داشبورد صاحبان برای نظارت بر چندین پارکینگ، رابط اپراتورها برای عملیات روزانه، و اپلیکیشن مشتری برای رزرو و یافتن پارکینگ نزدیک.', p1status:'فعال',
-    p2name:'بازار چوک', p2desc:'بازار سه‌زبانه (انگلیسی، دری، پشتو) برای خرید، فروش و کرایه موتر، ملکیت، الکترونیک، جواهرات، فیشن و خدمات، همراه با درخواست‌های مشتریان و بازار عمده‌فروشی ویژه برای تاجران.', p2status:'آنلاین',
-    p3name:'راه ابریشم ژمان (RAZ)', p3desc:'سیستم مدیریت باربری و لجستیک برای یک اپراتور کارگوی فرامرزی که مسیرهای چین و آسیای مرکزی را اداره می‌کند. ردیابی محموله، عملیات انبار، حسابداری و رابط‌های کارمندان به دری و پشتو.', p3status:'آنلاین',
-    p4name:'DEyi', p4desc:'سیستم ERP سازمانی چندکسب‌وکاره که سه عملیات را روی یک پلتفرم اداره می‌کند: تدارکات تجاری، تبادل ارز، و حمل‌ونقل بار میان چین و آسیای مرکزی، با حسابداری و گزارش‌دهی مشترک در همه واحدهای کسب‌وکار.', p4status:'فعال',
-    p5name:'تجارت', p5desc:'اپلیکیشن مدیریت دکان که تمام کسب‌وکار را در یک صفحه می‌آورد: فروش سریع با ارسال بل در واتساپ، اجناس در هر گدام، دکان و موتر، قرض‌های مشتریان و تأمین‌کنندگان، واردات با قیمت تمام‌شد، و مفاد واقعی هر ماه. به دری، پشتو و انگلیسی.', p5status:'فعال',
-    whyEyebrow:'چرا ما را انتخاب کنید', whyHeading:'تفاوت افتاب‌اُس',
-    whySub:'انضباط مهندسی آمریکایی، همراه با شناخت واقعی از بازارهایی که مشتریان ما در آن فعالیت می‌کنند.',
-    w1num:'۰۱', w1title:'مهندسی آموزش‌دیده آمریکایی', w1desc:'تأسیس‌شده و رهبری‌شده توسط متخصص علوم کامپیوتر با تحصیلات آمریکایی، با افتخار سوما کام لاود از دانشگاه بری میامی، آموزش‌دیده با استاندارد سیلیکون‌ولی و سازنده برای کسب‌وکارها در سراسر جهان.',
-    w2num:'۰۲', w2title:'ساخته‌شده برای بازار شما', w2desc:'هر محصول بر اساس کاربران شما، زبان‌های شما و واقعیت‌های کسب‌وکار شما طراحی می‌شود. ما به پنج زبان تحویل می‌دهیم و برای شیوه واقعی کار مردم طراحی می‌کنیم.',
-    w3num:'۰۳', w3title:'تحویل کامل', w3desc:'از معماری سیستم و ممیزی امنیتی تا استقرار و پشتیبانی بلندمدت، ما چرخه کامل هر محصولی را در اختیار داریم.',
-    founderLabel:'درباره بنیان‌گذار', founderName:'آفتاب عالم مسجدی', founderTitle:'بنیان‌گذار و رهبر فنی',
-    founderBio:'آفتاب عالم مسجدی پس از اخذ مدرک لیسانس علوم کامپیوتر با افتخار سوما کام لاود از دانشگاه بری در میامی، فلوریدا، افتاب‌اُس را تأسیس کرد. او در آنجا بورسیه استمپس، بالاترین افتخار دانشگاه، را دریافت کرد. آفتاب با تخصص در هوش مصنوعی، امنیت سایبری و مهندسی سیستم‌های کامل، نرم‌افزار درجه سازمانی برای کسب‌وکارهایی می‌سازد که مدت‌ها از فناوری مدرن بی‌بهره بوده‌اند، از شرکت‌های باربری تا بازارهای دیجیتال. افتاب‌اُس از میامی و دبی فعالیت می‌کند و انضباط مهندسی آمریکایی را با شناخت عمیق بازارهای نوظهور ترکیب می‌کند.',
-    founderCred:'بورسیه استمپس · دانشگاه بری میامی · سوما کام لاود',
-    testEyebrow:'نظرات مشتریان', testHeading:'مورد اعتماد کسب‌وکارهای در حال رشد',
-    testSub:'از شبکه‌های باربری و پارکینگ‌ها تا رستوران‌ها و بازارهای دیجیتال. کسب‌وکارها به افتاب‌اُس اعتماد می‌کنند که نرم‌افزار موردنیازشان را بسازد.',
-    t1quote:'من عملیات روزانه در یکی از پارکینگ‌ها را مدیریت می‌کنم. قبل از یاجیف، همه چیز روی کاغذ ثبت می‌شد و راحت اشتباه پیش می‌آمد. حالا می‌توانم همه رزروها، جای‌های اشغال‌شده و پرداخت‌ها را از یک صفحه ببینم. کار را واقعاً ساده‌تر کرده است.',
-    t1name:'حسین', t1role:'مسئول عملیات پارکینگ، یاجیف',
-    t2quote:'هر هفته کارگو از طریق چین و قزاقستان جابجا می‌کنیم و نگه‌داشتن حساب همه چیز قبلاً در ذهن کسی بود، نه روی کاغذ. آفتاب برای ما سیستمی ساخت که هر محموله را از انبار چین تا تحویل نهایی ردیابی می‌کند، حسابداری ما را مدیریت می‌کند و به شکلی کار می‌کند که کارمندان ما واقعاً فکر می‌کنند، به دری و پشتو، نه فقط انگلیسی. واقعی است و کار می‌کند.',
-    t2name:'نجیب ژمان', t2role:'مدیر عامل، راه ابریشم ژمان (RAZ) باربری و لجستیک',
-    t3quote:'ما از یک غرفه در بازار سنتی می‌فروشیم و مشتریان باید با پرس‌وجو ما را پیدا می‌کردند. با بازارچوک به دری و پشتو آنلاین هستیم، مشتریان قبل از آمدن می‌توانند موجودی ما را ببینند و پیام بدهند. خریدارانی آورد که هرگز به آن‌ها دسترسی نداشتیم.',
-    t3name:'محمود', t3role:'تاجر بازار، بازارچوک',
-    contactEyebrow:'با ما کار کنید', contactHeading:'آماده ساختن چیز استثنایی هستید؟',
-    contactSub:'چه به سیستم ERP، بازار دیجیتال یا وب‌سایت تجاری جهانی نیاز داشته باشید، بیایید صحبت کنیم. ما با مشتریان در آمریکا، خلیج فارس و سراسر جهان کار می‌کنیم.',
-    fNameLabel:'نام کامل', fNamePlaceholder:'نام کامل شما',
-    fCompanyLabel:'نام شرکت', fCompanyPlaceholder:'شرکت یا سازمان شما',
-    fEmailLabel:'آدرس ایمیل', fEmailPlaceholder:'ایمیل شما',
-    fPhoneLabel:'تلفن / واتساپ (اختیاری)', fPhonePlaceholder:'شماره تلفن بین‌المللی',
-    fServiceLabel:'خدمات مورد نظر', fServiceDefault:'یک خدمت انتخاب کنید...',
-    fService1:'سیستم ERP و لجستیک', fService2:'بازار دیجیتال', fService3:'وب‌سایت تجاری',
-    fService4:'ابزارهای هوش مصنوعی', fService5:'امنیت سایبری', fService6:'سایر / مطمئن نیستم',
-    fService7:'اپلیکیشن تجاری یا موبایل',
-    fMessageLabel:'پروژه خود را توضیح دهید', fMessagePlaceholder:'پروژه، جدول زمانی و نیازهای خاص خود را شرح دهید...',
-    fSubmit:'ارسال از طریق واتساپ', fSuccessTitle:'در حال باز شدن واتساپ',
-    fSuccessMsg:'ممنون، {name}. واتساپ با پیام آماده‌شده باز می‌شود، فقط ارسال کنید. در اسرع وقت پاسخ می‌دهیم.',
-    fErrRequired:'این فیلد الزامی است', fErrEmail:'لطفاً یک آدرس ایمیل معتبر وارد کنید', fErrService:'لطفاً یک خدمت انتخاب کنید',
-    contactInfoTitle:'مستقیم تماس بگیرید',
-    labelEmail:'ایمیل', labelPhone:'تلفن', labelWhatsApp:'واتساپ', labelMiami:'دفتر میامی', labelDubai:'دفتر دبی',
-    waNote:'در واتساپ پیام بدهید، لطفاً در اولین پیام AftabOS.com را ذکر کنید',
-    responseNote:'پرسش‌های دریافت‌شده از طریق این وب‌سایت معمولاً ظرف ۲۴ ساعت پاسخ داده می‌شوند.',
-    waCtaEyebrow:'روش ترجیحی تماس', waCtaHeading:'سریع‌ترین راه تماس با ما واتساپ است',
-    waCtaSub:'یک پیام مستقیم از فرم سریع‌تر است. اکثر پرسش‌ها همان روز پاسخ داده می‌شوند. به انگلیسی، عربی، دری یا پشتو پیام بدهید.',
-    waCtaBtn:'پیام در واتساپ', orContact:'یا از طریق فرم ایمیل زیر ارسال کنید',
-    footerTagline:'آینده دیجیتال کسب‌وکار شما را از میامی تا دبی مهندسی می‌کنیم.',
-    footerNav:'ناوبری', footerLocations:'مکان‌ها', footerCopy:'© ۲۰۲۶ افتاب‌اُس. تمام حقوق محفوظ است.', footerLang:'زبان',
+    dir: 'rtl', short: 'دری',
+    title: 'AftabOS: نرم‌افزاری که کسب‌وکار شما با آن اداره می‌شود',
+    navServices: 'خدمات', navWork: 'کارهای ما', navProcess: 'روند کار', navAbout: 'درباره ما', navContact: 'تماس', navCta: 'آغاز پروژه',
+    heroEyebrow: 'استودیوی نرم‌افزار · میامی و دبی',
+    heroH1a: 'ما نرم‌افزاری را می‌سازیم که', heroH1b: 'کسب‌وکار شما با آن اداره می‌شود.',
+    heroSub: 'سیستم‌های ERP، بازارهای آنلاین، اپلیکیشن‌های تجاری و وب‌سایت‌ها؛ با استانداردهای جهانی و به زبان‌های دری، پشتو و انگلیسی.',
+    heroCta1: 'در واتساپ به ما پیام دهید', heroCta2: 'کارهای ما را ببینید',
+    heroBadgeL: 'فعال و در حال استفاده', heroBadgeN: '۵ محصول',
+    toastT: 'بل شماره ۱۹۱ ارسال شد', toastS: 'واتساپ · همین حالا',
+    statProducts: 'محصول فعال', statLangs: 'زبان پشتیبانی‌شده', statCities: 'دفتر، میامی و دبی', statFounded: 'سال تأسیس',
+    p_tj: 'تجارت', p_yg: 'یاجیف', p_bc: 'بازار چوک',
+
+    svcEyebrow: 'آنچه می‌سازیم', svcH2a: 'هر نرم‌افزاری که کسب‌وکار شما نیاز دارد،', svcH2b: 'ما می‌سازیم.',
+    svcSub: 'از یک وب‌سایت حرفه‌ای تا یک سیستم ERP کامل؛ نرم‌افزاری مطابق شیوه کار شرکت شما طراحی، ساخته، راه‌اندازی و پشتیبانی می‌کنیم.',
+    s1t: 'سیستم‌های ERP و عملیات', s1d: 'خرید، موجودی، حسابداری و گزارش‌ها در یک سیستم که بر اساس عملیات شما ساخته شده است.',
+    s2t: 'بازارهای آنلاین', s2d: 'پلتفرم‌های چندزبانه که خریداران و فروشندگان را در هر جا به هم وصل می‌کنند؛ آماده برای رشد.',
+    s3t: 'اپلیکیشن‌های تجاری و موبایل', s3d: 'اپلیکیشن مدیریت دوکان، فروش، رزرو و مشتری، به زبان‌هایی که کارمندان و مشتریان شما به کار می‌برند.',
+    s4t: 'وب‌سایت‌های حرفه‌ای', s4d: 'وب‌سایت‌های سریع و چندزبانه که اعتماد مشتری را جلب می‌کنند و بازدیدکننده را به مشتری تبدیل می‌کنند.',
+    s5t: 'ابزارهای هوش مصنوعی', s5d: 'دستیارهای واتساپ و خودکارسازی کارها که به اداره هوشمندانه‌تر کسب‌وکار شما کمک می‌کنند.',
+    s6t: 'امنیت سایبری و سیستم‌ها', s6d: 'بررسی امنیتی و مستحکم‌سازی سیستم‌ها؛ امنیت از پایه در هر سیستم.',
+
+    workEyebrow: 'کارهای برجسته', workH2a: 'محصولات فعال،', workH2b: 'در استفاده روزانه.', live: 'فعال',
+    tjCat: 'اپلیکیشن مدیریت دوکان',
+    tjDesc: 'تمام دوکان در یک صفحه: فروش سریع با ارسال بل در واتساپ، موجودی هر گدام، قرض‌ها، قیمت تمام‌شد واردات و مفاد واقعی ماهانه.',
+    tjF1: 'ارسال بل در واتساپ', tjF2: 'موجودی هر گدام', tjF3: 'قرض‌ها و تأمین‌کنندگان', tjF4: 'مفاد واقعی',
+    dyCat: 'سیستم ERP گروهی', dyDesc: 'تدارکات، تبادله اسعار و انتقال بار میان چین و آسیای میانه، در یک پلتفرم.',
+    dyK1: 'تدارکات', dyK2: 'تبادله اسعار', dyK3: 'باربری',
+    ygCat: 'پلتفرم پارکینگ', ygDesc: 'داشبورد مالکان، ابزار کارمندان و اپلیکیشن مشتری برای یافتن و رزرو پارکینگ به‌صورت زنده.',
+    ygK1: 'پارکینگ', ygK2: 'جای پارک', ygK3: 'اشغال',
+    bcCat: 'بازار آنلاین', bcDesc: 'خرید، فروش و کرایه موتر، ملکیت، الکترونیک و موارد دیگر؛ به انگلیسی، دری و پشتو.',
+    bcWholesale: 'عمده‌فروشی',
+    rzCat: 'باربری و لوژستیک', rzDesc: 'ردیابی محموله‌ها، مدیریت گدام و حسابداری برای یک شرکت کارگوی فرامرزی.',
+    rzS1: 'در راه', rzS2: 'تحویل شد',
+
+    procEyebrow: 'روند کار ما', procH2a: 'از ایده تا راه‌اندازی،', procH2b: 'روشن و شفاف.',
+    n1: '۰۱', n2: '۰۲', n3: '۰۳', n4: '۰۴',
+    st1t: 'شناخت', st1d: 'یک مشوره رایگان برای درک کسب‌وکار و اهداف شما.',
+    st2t: 'طراحی', st2d: 'پلان، زمان‌بندی و قیمت روشن، همراه با صفحاتی که شما تأیید می‌کنید.',
+    st3t: 'ساخت', st3d: 'با استانداردهای جهانی، با پیشرفتی که هر هفته می‌بینید.',
+    st4t: 'راه‌اندازی و پشتیبانی', st4d: 'همراه شما راه‌اندازی می‌کنیم و برای آموزش، به‌روزرسانی و پشتیبانی در کنار شما می‌مانیم.',
+
+    whyEyebrow: 'تفاوت AftabOS',
+    whyH2a: 'انضباط مهندسی امریکایی، همراه با شناخت واقعی از', whyH2b: 'بازار شما.',
+    w1t: 'مهندسی با آموزش امریکایی', w1d: 'ساخته‌شده با معیار شرکت‌های پیشرو نرم‌افزاری امریکا: ایمن، سریع و قابل اعتماد.',
+    w2t: 'ساخته‌شده برای بازار شما', w2d: 'طراحی‌شده بر اساس کاربران شما، زبان‌های شما و شیوه واقعی کسب‌وکار در اینجا.',
+    w3t: 'تحویل کامل', w3d: 'معماری، امنیت، راه‌اندازی و پشتیبانی درازمدت؛ مسئولیت تمام مراحل با ماست.',
+
+    testEyebrow: 'سخن مشتریان ما',
+    q1: '«AftabOS برای ما سیستمی ساخت که هر محموله را از گدام چین تا تحویل نهایی، به دری و پشتو، ردیابی می‌کند. واقعی است و به‌خوبی کار می‌کند.»',
+    q1n: 'نجیب ژمان', q1r: 'رئیس عمومی، راه ابریشم ژمان (RAZ)',
+    q2: '«پیش از یاجیف، همه کارها روی کاغذ ثبت می‌شد. اکنون هر رزرو، هر جای خالی و هر پرداخت را در یک صفحه می‌بینم.»',
+    q2n: 'حسین', q2r: 'مسئول عملیات پارکینگ، یاجیف',
+    q3: '«قبلاً مشتریان با پرس‌وجو غرفه ما را پیدا می‌کردند. اکنون اجناس ما را آنلاین می‌بینند و پیش از آمدن به ما پیام می‌دهند.»',
+    q3n: 'محمود', q3r: 'تاجر بازار، بازار چوک',
+
+    ctaEyebrow: 'مشوره رایگان', ctaH2a: 'آماده ساختن چیزی', ctaH2b: 'استثنایی هستید؟',
+    ctaSub: 'شیوه کار کسب‌وکار خود را با ما در میان بگذارید. در مدت ۴۸ ساعت یک پلان روشن همراه با زمان‌بندی و قیمت دریافت می‌کنید؛ به دری، پشتو یا انگلیسی.',
+    ctaWa: 'واتساپ', ctaCall: 'تماس بگیرید',
+    footLoc: 'میامی و دبی', footCopy: '© ۲۰۲۶ AftabOS. تمام حقوق محفوظ است.',
+    waMsg: 'سلام AftabOS، وب‌سایت aftabos.com را دیدم و می‌خواهم درباره یک پروژه برای کسب‌وکارم صحبت کنم.',
+
+    tjShop: 'فروشگاه برکت', tjDate: 'چهارشنبه، ۱۱ قوس ۱۴۰۵', tjLang: 'دری',
+    tjStock: 'ارزش موجودی', tjWh: 'گدام', tjShops: 'دوکان‌ها', tjSales: 'فروش امروز', tj1sale: '۱ فروش',
+    tjMonth: 'این ماه', tjProfit: 'مفاد', tjOwe: 'طلب از مشتریان', tj3c: '۳ مشتری', tjYouOwe: 'قرض شما',
+    tjNew: 'فروش جدید', tjGold: 'نرخ طلای امروز', tjUpd: 'امروز ساعت ۰۸:۱۳ به‌روز شد', tjChange: 'تغییر', tjK24: '۲۴ عیار', tjK22: '۲۲ عیار',
+    tjT1: 'خانه', tjT2: 'موجودی', tjT3: 'فروش', tjT4: 'پول', tjT5: 'قرض‌ها',
+    tjK21: '۲۱ عیار', tjK18: '۱۸ عیار', tjK14: '۱۴ عیار', tjRates: 'نرخ‌های امروز', tjUsd: '۱ دالر به افغانی',
+    bcExplore: 'مندوی را ببینید', bcH1: 'بهترین معاملات را', bcH2: 'در سراسر افغانستان بیابید', bcTag: 'میانجی تجارت محلی افغانستان',
+    bcC1: 'موتر', bcC2: 'ملکیت', bcC3: 'الکترونیک', bcC4: 'جواهرات', bcC5: 'فیشن و آرایشی', bcC6: 'خدمات',
+    bcReq: 'درخواست‌های مشتریان', bcReqSub: 'ببینید مردم چه می‌خواهند بخرند، یا درخواست خود را ثبت کنید.',
+    bcT1: 'خانه', bcT2: 'جستجو', bcT3: 'فروش', bcT4: 'ذخیره‌ها', bcT5: 'منو',
+    bcRegT: 'کسب‌وکار خود را ثبت کنید', bcRegD: 'صفحه دوکان خود را داشته باشید، اعلان‌هایتان را مدیریت کنید و به هزاران مشتری در سراسر افغانستان برسید.', bcRegB: 'مشاهده پلان‌ها',
   },
 
   ps: {
-    dir:'rtl', flag:'🇦🇫', code:'پښتو',
-    navServices:'خدمتونه', navWork:'زموږ کارونه', navAbout:'زموږ د پیژندنې', navContact:'اړیکه', navCta:'له موږ سره اړیکه ونیسئ',
-    heroEyebrow:'د سافټویر سټوډیو · میامي او دوبۍ', statProducts:'فعال محصولات', statLangs:'ملاتړ شوې ژبې', statCities:'دفترونه، میامي او دوبۍ', statFounded:'د تاسیس کال',
-    heroHeadline:'موږ ستاسو د سوداګرۍ ډیجیټل زیربنا جوړوو',
-    heroSub:'موږ د سوداګریو او شرکتونو لپاره ځانګړی سافټویر ډیزاین او جوړوو: ERP سیستمونه، ډیجیټل بازارونه، سوداګریز او موبایل اپونه، او مسلکي ویبسایټونه، د نړیوالو معیارونو سره.',
-    heroCta1:'زموږ کارونه وګورئ', heroCta2:'اړیکه ونیسئ',
-    heroTrust:'میامي، فلوریډا، امریکا', heroTrust2:'دوبۍ، متحده عربي امارات', heroTrust3:'تاسیس ۲۰۲۴',
-    scrollLabel:'ښکته',
-    servicesEyebrow:'زموږ خدمتونه', servicesHeading:'موږ څه جوړوو',
-    servicesSub:'که ستاسو سوداګري ورته اړتیا لري، موږ یې جوړوو. له یوه مسلکي ویبسایټ نه تر بشپړ ERP پورې، موږ ستاسو د شرکت د کار له طریقې سره سم سافټویر ډیزاین، جوړ، پیل او ملاتړ کوو.',
-    s1title:'ERP او عملیاتي سیستمونه', s1desc:'د سوداګرۍ، باربرۍ، لوجستیک او ګڼو سوداګریو ډلو لپاره ځانګړی ERP: تدارکات، توکي، حسابداري او راپورونه په یوه سیستم کې چې ستاسو د عملیاتو پر بنسټ جوړ شوی.',
-    s2title:'ډیجیټل بازارونه', s2desc:'ګڼ ژبیز بشپړ ای-کامرس پلیټفارمونه چې پیرودونکي او پلورونکي هر ځای سره نښلوي. د پراختیا لپاره جوړ شوي، د ریښتینو کاروونکو لپاره جوړ شوي.',
-    s3title:'مسلکي ویبسایټونه', s3desc:'د شرکتونو، رستورانتونو، پلورنځیو او خدماتي سوداګریو لپاره چټک او ګڼ ژبیز ویبسایټونه او ویب اپونه، د باور ګټلو او لیدونکو په پېرودونکو د بدلولو لپاره ډیزاین شوي.',
-    s4title:'د AI وسیلې', s4desc:'هوښیار اتومات او د AI مرستندویان چې سوداګریو سره مرسته کوي هوښیارانه کار وکړي. د واټساپ د پوهې اجنټانو نه تر د پروسو اتومات کولو پورې.',
-    s5title:'سایبري امنیت او سیستمونه', s5desc:'د ډیجیټل سوداګریو لپاره امنیتي پلټنې، د RLS پالیسۍ ډیزاین او د اپلیکیشن سختول. موږ خوندي سیستمونه له بنسټه جوړوو.',
-    s6title:'سوداګریز او موبایل اپونه',
-    s6desc:'د دوکان مدیریت، پلور، توکو، بکینګ او پېرودونکو اپونه د موبایل او ویب لپاره، په هغو ژبو چې ستاسو ټیم او پېرودونکي یې په رښتیا کاروي.',
-    workEyebrow:'ښکاره شوي کارونه', workHeading:'زموږ پروژې',
-    workSub:'هغه محصولات چې موږ ډیزاین، جوړ او پیل کړي، تر ټولو نوي لومړی.',
-    p1name:'یاجیف', p1desc:'د پارکینګ مدیریت بشپړ پلیټفارم چې د ډیری پارکینګونو د نظارت لپاره د مالک ډشبورډ، د اپراتورانو انٹرفیس، او د نږدې پارکینګ موندلو او بکینګ لپاره د پیرودونکو اپ لري.', p1status:'فعال',
-    p2name:'بازار چوک', p2desc:'درې ژبیز بازار (انګلیسي، دري، پښتو) د موټرو، ملکیتونو، برېښنايي توکو، ګاڼو، فېشن او خدماتو د پېرلو، پلورلو او کرایې لپاره، د پېرودونکو د غوښتنو او د سوداګرو لپاره د ځانګړي عمده پلور بازار سره.', p2status:'ژوندی',
-    p3name:'د ابریشم راه ژمان (RAZ)', p3desc:'د باربرۍ او لوجستیک د مدیریت سیستم د یوه پولو پورې کارګو اپریټر لپاره چې د چین او منځنۍ آسیا له لارې مسیرونه چلوي. د محمولې ردیابي، د ذخیره خانې عملیات، حسابداري، او د کارمندانو رابطونه دري او پښتو کې.', p3status:'ژوندی',
-    p4name:'DEyi', p4desc:'د ګڼو سوداګریو سازماني ERP سیستم چې درې عملیات په یوه پلیټفارم چلوي: سوداګریز تدارکات، د اسعارو تبادله، او د چین او منځنۍ آسیا ترمنځ د بار لیږد، د ټولو سوداګریزو واحدونو لپاره ګډې حسابدارۍ او راپور ورکولو سره.', p4status:'فعال',
-    p5name:'تجارت', p5desc:'د دوکان د مدیریت اپ چې ټوله سوداګري په یوه پاڼه کې راولي: چټک پلور او بل په واټساپ کې لیږل، توکي په هر ګودام، دوکان او موټر کې، د پېرودونکو او عرضه کوونکو پورونه، واردات په تمام شوي قیمت، او د هرې میاشتې اصلي ګټه. په دري، پښتو او انګلیسي.', p5status:'فعال',
-    whyEyebrow:'ولې موږ غوره کړئ', whyHeading:'د افتاب‌اُس توپیر',
-    whySub:'د امریکایي انجینیرۍ نظم، د هغو بازارونو له ریښتیني پوهې سره چې زموږ پیرودونکي پکې کار کوي.',
-    w1num:'۰۱', w1title:'د امریکا روزل شوی انجینیري', w1desc:'د امریکایي زده کړو لرونکي کمپیوټر ساینس پوه لخوا تاسیس او رهبري شوی، د میامي بري پوهنتون نه د سوما کام لاود ویاړ سره، د سیلیکون ولي معیار سره روزل شوی او د نړۍ سوداګریو لپاره جوړونکی.',
-    w2num:'۰۲', w2title:'ستاسو د بازار لپاره جوړ شوی', w2desc:'هر محصول ستاسو د کاروونکو، ستاسو د ژبو او ستاسو د سوداګرۍ واقعیتونو پر بنسټ ډیزاین کیږي. موږ په پنځو ژبو کې تحویلوو او د خلکو د ریښتیني کار د طریقې لپاره ډیزاین کوو.',
-    w3num:'۰۳', w3title:'د پای تر پایه تحویل', w3desc:'له سیستم معمارۍ او امنیت پلټنې نه تر ځای پرانستنې او اوږد مهاله ملاتړ، موږ د هر محصول بشپړ دوره ساتو.',
-    founderLabel:'د بنسټ ایښودونکي پیژندنه', founderName:'آفتاب عالم مسجدي', founderTitle:'بنسټ ایښودونکی او تخنیکي مشر',
-    founderBio:'آفتاب عالم مسجدي د افتاب‌اُس بنسټ کیښود وروسته له دې چې د میامي بري پوهنتون نه د سوما کام لاود ویاړ سره د کمپیوټر ساینس لیسانس ترلاسه کړ، چیرته چې هغه سټیمپس سکالرشیپ، د پوهنتون تر ټولو لوړ ویاړ، ترلاسه کړ. د AI، سایبري امنیت او بشپړ سیستمونو انجینیرۍ کې روزل شوی، آفتاب د هغو سوداګریو لپاره سازماني کچې سافټویر جوړوي چې له اوږدې مودې راهیسې له عصري ټکنالوژۍ بې برخې پاتې دي، له باربري شرکتونو نه تر ډیجیټل بازارونو پورې. افتاب‌اُس له میامي او دوبۍ نه فعالیت کوي او د امریکایي انجینیرۍ نظم د نویو بازارونو له ژورې پوهې سره یوځای کوي.',
-    founderCred:'سټیمپس سکالر · بري پوهنتون میامي · سوما کام لاود',
-    testEyebrow:'زموږ پیرودونکي وايي', testHeading:'د ودې په حال کې سوداګریو باور',
-    testSub:'له مالګرۍ شبکو او پارکینګونو نه تر رستورانتونو او ډیجیټل بازارونو. سوداګرۍ افتاب‌اُس ته باور کوي چې هغه سافټویر جوړ کړي چې هره ورځ یې کاروي.',
-    t1quote:'زه د یوه پارکینګ ورځنۍ عملیات اداره کوم. د یاجیف نه دمخه، هر څه لاسي ثبتیدل او اشتباه کول اسانه وو. اوس زه ټول بکینګونه، اشغال شوي ځایونه، او تادیات د یوه سکرین نه لیدلای شم. کار یې واقعاً اسان کړی دی.',
-    t1name:'حسین', t1role:'د پارکینګ عملیاتي اجنټ، یاجیف',
-    t2quote:'موږ هره اونۍ د چین او قزاقستان له لارې کارګو لیږدوو، او د ټولو حساب ساتل به د چا په سر کې و، نه د کاغذ پر مخ. آفتاب موږ ته یو سیستم جوړ کړ چې هره محموله د چین له ذخیره خانې نه تر وروستۍ تحویل ردیابي کوي، زموږ د حسابدارۍ کار اداره کوي، او هغه طریقه کار کوي چې زموږ کارمندان واقعاً فکر کوي، دري او پښتو کې، نه یوازې انګلیسي کې. حقیقي دی او کار کوي.',
-    t2name:'نجیب ژمان', t2role:'عمومي مدیر، د ابریشم راه ژمان (RAZ) مالګري او لوجستیک',
-    t3quote:'موږ په سنتي بازار کې له یوې غرفې نه پلور کوو او پیرودونکي باید په پوښتلو موږ موندلو. د بازارچوک سره موږ آنلاین په دري او پښتو کې لیست یو، خلک کولای شي له راتلو نه دمخه زموږ توکي وګوري او پیغام راولیږي. هغه پیرودونکي یې راوستل چې موږ به پخپله هیڅکله نه وای موندلي.',
-    t3name:'محمود', t3role:'د بازار سوداګر، بازارچوک',
-    contactEyebrow:'له موږ سره کار وکړئ', contactHeading:'د یو استثنایي شي جوړولو لپاره چمتو یاست؟',
-    contactSub:'که تاسو د ERP سیستم، ډیجیټل بازار یا نړیوال سوداګریز ویبسایټ ته اړتیا لرئ، راځئ خبرې وکړو. موږ په امریکا، خلیج او نړیواله کچه له پیرودونکو سره کار کوو.',
-    fNameLabel:'بشپړ نوم', fNamePlaceholder:'ستاسو بشپړ نوم',
-    fCompanyLabel:'د شرکت نوم', fCompanyPlaceholder:'ستاسو شرکت یا سازمان',
-    fEmailLabel:'د بریښنالیک پته', fEmailPlaceholder:'ستاسو بریښنالیک',
-    fPhoneLabel:'ټیلیفون / واټساپ (اختیاري)', fPhonePlaceholder:'نړیوال شمیره',
-    fServiceLabel:'د علاقې خدمت', fServiceDefault:'یو خدمت غوره کړئ...',
-    fService1:'ERP او لوجستیک سیستم', fService2:'ډیجیټل بازار', fService3:'سوداګریز ویبسایت',
-    fService4:'AI وسیلې او اتومات', fService5:'سایبري امنیت', fService6:'نور / ډاډه نه یم',
-    fService7:'سوداګریز یا موبایل اپ',
-    fMessageLabel:'ستاسو پروژه تشریح کړئ', fMessagePlaceholder:'خپله پروژه، د وخت جدول او ځانګړي اړتیاوې توضیح کړئ...',
-    fSubmit:'واټساپ له لارې واستوئ', fSuccessTitle:'واټساپ خلاصیږي',
-    fSuccessMsg:'مننه، {name}. واټساپ ستاسو چمتو شوي پیغام سره خلاصیږي، یوازې یې واستوئ. موږ به ژر ځواب درکړو.',
-    fErrRequired:'دا ساحه اړینه ده', fErrEmail:'مهرباني وکړئ یو سم بریښنالیک پته دننه کړئ', fErrService:'مهرباني وکړئ یو خدمت غوره کړئ',
-    contactInfoTitle:'مستقیم اړیکه ونیسئ',
-    labelEmail:'بریښنالیک', labelPhone:'ټیلیفون', labelWhatsApp:'واټساپ', labelMiami:'د میامي دفتر', labelDubai:'د دوبۍ دفتر',
-    waNote:'زموږ سره واټساپ کې پیغام واستوئ، مهرباني وکړئ خپل لومړي پیغام کې AftabOS.com یادونه وکړئ',
-    responseNote:'د دې ویبسایت له لارې ترلاسه شوي پوښتنې معمولاً د ۲۴ ساعتونو دننه ځواب کیږي.',
-    waCtaEyebrow:'غوره اړیکه', waCtaHeading:'له موږ سره د اړیکې تر ټولو چټکه لار واټساپ دی',
-    waCtaSub:'یو مستقیم پیغام له فورم نه چټک دی. ډیری پوښتنې په همغه ورځ ځواب کیږي. په انګلیسي، عربي، دري یا پښتو کې پیغام واستوئ.',
-    waCtaBtn:'واټساپ کې پیغام واستوئ', orContact:'یا لاندې د ایمیل له لارې پوښتنه واستوئ',
-    footerTagline:'ستاسو د سوداګرۍ ډیجیټل راتلونکی له میامي نه تر دوبۍ پورې انجینیري کوو.',
-    footerNav:'ناوبري', footerLocations:'ځایونه', footerCopy:'© ۲۰۲۶ افتاب‌اُس. ټول حقونه خوندي دي.', footerLang:'ژبه',
+    dir: 'rtl', short: 'پښتو',
+    title: 'AftabOS: هغه سافټویر چې ستاسو سوداګري پرې چلېږي',
+    navServices: 'خدمتونه', navWork: 'زموږ کارونه', navProcess: 'د کار بهیر', navAbout: 'زموږ په اړه', navContact: 'اړیکه', navCta: 'پروژه پیل کړئ',
+    heroEyebrow: 'د سافټویر سټوډیو · میامي او دوبۍ',
+    heroH1a: 'موږ هغه سافټویر جوړوو', heroH1b: 'چې ستاسو سوداګري پرې چلېږي.',
+    heroSub: 'ERP سیستمونه، آنلاین بازارونه، سوداګریز اپلیکیشنونه او ویب‌سایټونه؛ د نړیوالو معیارونو سره سم او په دري، پښتو او انګلیسي ژبو.',
+    heroCta1: 'موږ ته په واټساپ کې پیغام راولېږئ', heroCta2: 'زموږ کارونه وګورئ',
+    heroBadgeL: 'فعال او د کارونې په حال کې', heroBadgeN: '۵ محصولات',
+    toastT: 'بل ګڼه ۱۹۱ ولېږل شو', toastS: 'واټساپ · همدا اوس',
+    statProducts: 'فعال محصولات', statLangs: 'ملاتړ شوې ژبې', statCities: 'دفترونه، میامي او دوبۍ', statFounded: 'د تأسیس کال',
+    p_tj: 'تجارت', p_yg: 'یاجیف', p_bc: 'بازار چوک',
+
+    svcEyebrow: 'موږ څه جوړوو', svcH2a: 'هر هغه سافټویر چې ستاسو سوداګري ورته اړتیا لري،', svcH2b: 'موږ یې جوړوو.',
+    svcSub: 'له یوه مسلکي ویب‌سایټ څخه تر بشپړ ERP پورې؛ ستاسو د شرکت د کار د طریقې سره سم سافټویر ډیزاینوو، جوړوو، پیلوو او ملاتړ یې کوو.',
+    s1t: 'ERP او عملیاتي سیستمونه', s1d: 'پېر، موجودي، حسابداري او راپورونه په یوه سیستم کې چې ستاسو د عملیاتو پر بنسټ جوړ شوی.',
+    s2t: 'آنلاین بازارونه', s2d: 'څوژبي پلیټفارمونه چې پېرودونکي او پلورونکي هر چېرې سره نښلوي؛ د ودې لپاره چمتو.',
+    s3t: 'سوداګریز او موبایل اپلیکیشنونه', s3d: 'د دوکان د مدیریت، پلور، بکینګ او پېرودونکو اپلیکیشنونه، په هغو ژبو چې ستاسو خلک یې کاروي.',
+    s4t: 'مسلکي ویب‌سایټونه', s4d: 'چټک او څوژبي ویب‌سایټونه چې د پېرودونکو باور ګټي او لیدونکي په پېرودونکو بدلوي.',
+    s5t: 'د مصنوعي ځیرکتیا وسایل', s5d: 'د واټساپ مرستندویان او د کارونو اتومات کول چې ستاسو سوداګري هوښیارانه چلوي.',
+    s6t: 'سایبري امنیت او سیستمونه', s6d: 'امنیتي ارزونه او د سیستمونو پیاوړتیا؛ له بنسټه خوندي سیستمونه.',
+
+    workEyebrow: 'غوره کارونه', workH2a: 'فعال محصولات،', workH2b: 'په ورځني کارونه کې.', live: 'فعال',
+    tjCat: 'د دوکان د مدیریت اپلیکیشن',
+    tjDesc: 'ټول دوکان په یوه پاڼه کې: چټک پلور او په واټساپ بل لېږل، د هر ګدام موجودي، پورونه، د وارداتو بشپړ لګښت او د میاشتې رښتینې ګټه.',
+    tjF1: 'په واټساپ بل لېږل', tjF2: 'د هر ګدام موجودي', tjF3: 'پورونه او عرضه کوونکي', tjF4: 'رښتینې ګټه',
+    dyCat: 'ګډ ERP سیستم', dyDesc: 'تدارکات، د اسعارو تبادله او د چین او منځنۍ آسیا ترمنځ د بار لېږد، په یوه پلیټفارم کې.',
+    dyK1: 'تدارکات', dyK2: 'د اسعارو تبادله', dyK3: 'باربري',
+    ygCat: 'د پارکینګ پلیټفارم', ygDesc: 'د مالکانو ډشبورډونه، د کارکوونکو وسایل او د پېرودونکو اپلیکیشن چې پارکینګ په ژوندۍ بڼه ومومي او بک یې کړي.',
+    ygK1: 'پارکینګونه', ygK2: 'ځایونه', ygK3: 'نیول شوي',
+    bcCat: 'آنلاین بازار', bcDesc: 'د موټرو، ملکیتونو، برېښنايي توکو او نورو پېر، پلور او کرایه؛ په انګلیسي، دري او پښتو.',
+    bcWholesale: 'عمده پلور',
+    rzCat: 'باربري او لوژستیک', rzDesc: 'د یوه پوله‌ییز کارګو شرکت لپاره د محمولو تعقیب، د ګدام مدیریت او حسابداري.',
+    rzS1: 'په لاره کې', rzS2: 'وسپارل شوه',
+
+    procEyebrow: 'زموږ د کار بهیر', procH2a: 'له مفکورې تر پیل پورې،', procH2b: 'روښانه او شفاف.',
+    n1: '۰۱', n2: '۰۲', n3: '۰۳', n4: '۰۴',
+    st1t: 'پېژندنه', st1d: 'یوه وړیا مشوره، څو ستاسو سوداګري او موخې وپېژنو.',
+    st2t: 'ډیزاین', st2d: 'روښانه پلان، مهال‌وېش او بیه، له هغو پاڼو سره چې تاسو یې تأییدوئ.',
+    st3t: 'جوړونه', st3d: 'د نړیوالو معیارونو سره سم، له داسې پرمختګ سره چې هره اونۍ یې وینئ.',
+    st4t: 'پیل او ملاتړ', st4d: 'له تاسو سره یوځای پیل کوو او د روزنې، تازه کولو او ملاتړ لپاره ستاسو تر څنګ پاتې کېږو.',
+
+    whyEyebrow: 'د AftabOS توپیر',
+    whyH2a: 'امریکایي انجینیري ډسپلین، د', whyH2b: 'ستاسو د بازار له رښتینې پېژندنې سره.',
+    w1t: 'د امریکا روزل شوې انجینیري', w1d: 'د امریکا د مخکښو سافټویر شرکتونو په معیار جوړ: خوندي، چټک او د باور وړ.',
+    w2t: 'ستاسو د بازار لپاره جوړ شوی', w2d: 'ستاسو د کاروونکو، ستاسو د ژبو او دلته د سوداګرۍ د رښتینې طریقې پر بنسټ ډیزاین شوی.',
+    w3t: 'بشپړه سپارنه', w3d: 'معماري، امنیت، پیل او اوږدمهاله ملاتړ؛ د ټولو پړاوونو مسؤلیت زموږ دی.',
+
+    testEyebrow: 'زموږ پېرودونکي څه وایي',
+    q1: '«AftabOS موږ ته داسې سیستم جوړ کړ چې هره محموله د چین له ګدام څخه تر وروستي سپارلو پورې، په دري او پښتو، تعقیبوي. رښتینی دی او په ښه توګه کار کوي.»',
+    q1n: 'نجیب ژمان', q1r: 'عمومي رئیس، راه ابریشم ژمان (RAZ)',
+    q2: '«د یاجیف څخه مخکې ټول کارونه پر کاغذ ثبتېدل. اوس هر بکینګ، هر خالي ځای او هره تادیه په یوه پاڼه کې وینم.»',
+    q2n: 'حسین', q2r: 'د پارکینګ د عملیاتو مسؤل، یاجیف',
+    q3: '«پخوا پېرودونکو زموږ غرفه په پوښتنو پیدا کوله. اوس زموږ توکي آنلاین ویني او تر راتګ مخکې موږ ته پیغام راکوي.»',
+    q3n: 'محمود', q3r: 'د بازار سوداګر، بازار چوک',
+
+    ctaEyebrow: 'وړیا مشوره', ctaH2a: 'د یو څه غیر معمولي', ctaH2b: 'جوړولو ته چمتو یاست؟',
+    ctaSub: 'د خپلې سوداګرۍ د کار طریقه له موږ سره شریکه کړئ. په ۴۸ ساعتونو کې به روښانه پلان، مهال‌وېش او بیه ترلاسه کړئ؛ په دري، پښتو یا انګلیسي.',
+    ctaWa: 'واټساپ', ctaCall: 'زنګ ووهئ',
+    footLoc: 'میامي او دوبۍ', footCopy: '© ۲۰۲۶ AftabOS. ټول حقونه خوندي دي.',
+    waMsg: 'سلام AftabOS، ما aftabos.com ولید او غواړم د خپلې سوداګرۍ لپاره د یوې پروژې په اړه خبرې وکړم.',
+
+    tjShop: 'د برکت پلورنځی', tjDate: 'چهارشنبه، ۱۱ لیندۍ ۱۴۰۵', tjLang: 'پښتو',
+    tjStock: 'د موجودۍ ارزښت', tjWh: 'ګدام', tjShops: 'دوکانونه', tjSales: 'د نن پلور', tj1sale: '۱ پلور',
+    tjMonth: 'دا میاشت', tjProfit: 'ګټه', tjOwe: 'پېرودونکي درته پوروړي دي', tj3c: '۳ پېرودونکي', tjYouOwe: 'ستاسو پور',
+    tjNew: 'نوی پلور', tjGold: 'د نن د سرو زرو نرخ', tjUpd: 'نن ۰۸:۱۳ بجې تازه شو', tjChange: 'بدلون', tjK24: '۲۴ عیاره', tjK22: '۲۲ عیاره',
+    tjT1: 'کور', tjT2: 'موجودي', tjT3: 'پلور', tjT4: 'پیسې', tjT5: 'پورونه',
+    tjK21: '۲۱ عیاره', tjK18: '۱۸ عیاره', tjK14: '۱۴ عیاره', tjRates: 'د نن نرخونه', tjUsd: '۱ ډالر په افغانیو',
+    bcExplore: 'منډوی وګورئ', bcH1: 'په ټول افغانستان کې', bcH2: 'غوره معاملې ومومئ', bcTag: 'د افغانستان د سیمه‌ییزې سوداګرۍ منځګړی',
+    bcC1: 'موټر', bcC2: 'ملکیت', bcC3: 'برېښنايي توکي', bcC4: 'ګاڼې', bcC5: 'فېشن او سينګار', bcC6: 'خدمتونه',
+    bcReq: 'د پېرودونکو غوښتنې', bcReqSub: 'وګورئ خلک څه پېرل غواړي، یا خپله غوښتنه ثبت کړئ.',
+    bcT1: 'کور', bcT2: 'لټون', bcT3: 'پلور', bcT4: 'خوندي', bcT5: 'مینو',
+    bcRegT: 'خپله سوداګري ثبت کړئ', bcRegD: 'خپله د دوکان پاڼه ولرئ، اعلانونه مو اداره کړئ او په ټول افغانستان کې زرګونو پېرودونکو ته ورسېږئ.', bcRegB: 'پلانونه وګورئ',
   },
 
   zh: {
-    dir:'ltr', flag:'🇨🇳', code:'中文',
-    navServices:'服务', navWork:'项目', navAbout:'关于', navContact:'联系', navCta:'联系我们',
-    heroEyebrow:'软件工作室 · 迈阿密与迪拜', statProducts:'上线产品', statLangs:'支持语言', statCities:'办公地点，迈阿密与迪拜', statFounded:'成立年份',
-    heroHeadline:'我们为您的企业构建数字基础设施',
-    heroSub:'我们为企业和公司设计并开发定制软件：ERP系统、数字市场、商业与移动应用，以及专业网站，均符合国际工程标准。',
-    heroCta1:'查看我们的项目', heroCta2:'立即联系',
-    heroTrust:'美国佛罗里达州迈阿密', heroTrust2:'阿联酋迪拜', heroTrust3:'成立于2024年',
-    scrollLabel:'向下滚动',
-    servicesEyebrow:'我们的服务', servicesHeading:'我们构建什么',
-    servicesSub:'只要您的业务需要，我们就能构建。从专业网站到完整的ERP系统，我们根据贵公司的运作方式设计、开发、上线并提供支持。',
-    s1title:'ERP与运营系统', s1desc:'为贸易、货运、物流及多业务集团定制ERP：采购、库存、财务与报表集于一个围绕您运营打造的系统。',
-    s2title:'数字市场平台', s2desc:'连接各地买卖双方的全栈多语言电商平台。为规模化构建，为真实用户设计。',
-    s3title:'专业网站', s3desc:'为企业、餐厅、零售商和服务公司打造快速的多语言网站和网络应用，建立信任并将访客转化为客户。',
-    s4title:'AI驱动工具', s4desc:'帮助企业更智能运营的智能自动化和AI助手，从WhatsApp知识代理到流程自动化。',
-    s5title:'网络安全与系统', s5desc:'为数字企业提供安全审计、RLS策略设计和应用加固服务。从零开始构建安全系统。',
-    s6title:'商业与移动应用',
-    s6desc:'店铺管理、收银、库存、预约及客户应用，覆盖手机和网页，使用您的团队和客户真正使用的语言。',
-    workEyebrow:'精选项目', workHeading:'我们的项目',
-    workSub:'我们设计、开发并上线的产品，按时间从新到旧排列。',
-    p1name:'Yagif', p1desc:'一体化停车管理平台，涵盖多停车场业主仪表板、日常运营代理界面，以及用于实时预订和查找附近停车位的客户应用。', p1status:'上线运营',
-    p2name:'Baazar Chawk数字市场', p2desc:'三语种（英语、达里语、普什图语）综合交易平台，可买卖和租赁车辆、房产、电子产品、珠宝、时尚商品及各类服务，并提供买家需求发布和面向商户的专属批发市场。', p2status:'已上线',
-    p3name:'Rah-E-Abrishum Zhaman（RAZ）', p3desc:'为经营中国与中亚跨境货运的运营商构建的货物与物流管理系统。涵盖货物追踪、仓库运营、财务管理以及达里语和普什图语员工界面。', p3status:'已上线',
-    p4name:'DEyi', p4desc:'多业务企业ERP，在同一平台上运营三项业务：贸易采购、货币兑换，以及中国与中亚之间的货运代理，各业务单元共享财务核算与报表。', p4status:'上线运营',
-    p5name:'Toujarat', p5desc:'店铺管理应用，把整个生意放在一个屏幕上：快速开单并通过WhatsApp发送账单，管理每个仓库、店铺和车辆的库存，追踪客户与供应商欠款，按完整到岸成本核算进口，并计算每月真实利润。支持达里语、普什图语和英语。', p5status:'上线运营',
-    whyEyebrow:'为什么选择我们', whyHeading:'AftabOS的差异',
-    whySub:'美国工程标准，加上对客户所在市场的真实理解。',
-    w1num:'01', w1title:'美国培训的工程能力', w1desc:'由美国培养的计算机科学家创立并领导，以最优等成绩荣誉毕业于迈阿密巴里大学，以硅谷标准训练，为全球企业构建产品。',
-    w2num:'02', w2title:'为您的市场而建', w2desc:'每个产品都围绕您的用户、您的语言和您的商业现实而设计。我们以五种语言交付，并按照人们真实的工作方式设计。',
-    w3num:'03', w3title:'端到端交付', w3desc:'从系统架构和安全审计到部署和长期支持，我们拥有所构建的每个产品的完整生命周期。',
-    founderLabel:'关于创始人', founderName:'Aftab Alam Masjidi', founderTitle:'创始人兼技术负责人',
-    founderBio:'Aftab Alam Masjidi在佛罗里达州迈阿密巴里大学以最优等成绩（Summa Cum Laude）荣誉毕业于计算机科学专业后，创立了AftabOS。他在那里获得了Stamps奖学金，即大学最高荣誉奖项。经过AI、网络安全和全栈系统工程的训练，Aftab为长期缺乏现代技术服务的企业构建企业级软件，从货运公司到数字市场。AftabOS在迈阿密和迪拜运营，将美国工程标准与对新兴市场的深刻理解相结合。',
-    founderCred:'Stamps学者 · 迈阿密巴里大学 · 最优秀毕业生',
-    testEyebrow:'客户评价', testHeading:'获得成长型企业的信任',
-    testSub:'从货运网络和停车场到餐厅和数字市场。各地企业信赖AftabOS构建他们日常运营所需的软件。',
-    t1quote:'我负责停车场的日常运营。在Yagif出现之前，所有事情都靠手工记录，很容易漏掉或搞混付款记录。现在我可以从一个界面看到所有预订、哪些车位已占用，并管理付款。它真的让工作变得更简单了。',
-    t1name:'Hussain', t1role:'停车运营代理，Yagif',
-    t2quote:'我们每周都要通过中国和哈萨克斯坦运输货物，以前所有货物信息都存在某个人的脑子里，没有任何书面记录。Aftab为我们开发了一套系统，能追踪每批货物从中国仓库到最终交付的全过程，同时处理我们的账务，而且完全按照我们员工的思维方式运作，使用达里语和普什图语，而不是只有英语。这是真实可用的系统。',
-    t2name:'Najeeb Zhaman', t2role:'总经理，Rah-e-Abrishum Zhaman（RAZ）货运与物流',
-    t3quote:'我们在传统集市的一个摊位售货，顾客以前要靠口耳相传才能找到我们。有了Baazar Chawk，我们用达里语和普什图语在线上架，顾客来之前就能看到我们的商品并联系我们。带来了我们自己接触不到的买家。',
-    t3name:'Mahmood', t3role:'集市商户，Baazar Chawk',
-    contactEyebrow:'与我们合作', contactHeading:'准备好构建卓越之作了吗？',
-    contactSub:'无论您需要ERP系统、数字市场还是世界级商业网站，让我们谈谈。我们与美国、海湾地区及全球客户合作。',
-    fNameLabel:'全名', fNamePlaceholder:'您的全名',
-    fCompanyLabel:'公司名称', fCompanyPlaceholder:'您的公司或组织',
-    fEmailLabel:'电子邮件地址', fEmailPlaceholder:'您的电子邮件',
-    fPhoneLabel:'电话 / WhatsApp（选填）', fPhonePlaceholder:'国际号码',
-    fServiceLabel:'感兴趣的服务', fServiceDefault:'请选择服务...',
-    fService1:'ERP与物流系统', fService2:'数字市场', fService3:'商业网站',
-    fService4:'AI工具与自动化', fService5:'网络安全与系统', fService6:'其他/不确定',
-    fService7:'商业或移动应用',
-    fMessageLabel:'描述您的项目', fMessagePlaceholder:'描述您的项目、时间表和具体要求...',
-    fSubmit:'通过WhatsApp发送', fSuccessTitle:'正在打开WhatsApp',
-    fSuccessMsg:'感谢您，{name}。WhatsApp正在打开，消息已预填写，点击发送即可。我们会尽快回复。',
-    fErrRequired:'此字段为必填项', fErrEmail:'请输入有效的电子邮件地址', fErrService:'请选择一项服务',
-    contactInfoTitle:'直接联系我们',
-    labelEmail:'电子邮件', labelPhone:'电话', labelWhatsApp:'WhatsApp', labelMiami:'迈阿密办公室', labelDubai:'迪拜办公室',
-    waNote:'通过WhatsApp联系我们，请在第一条消息中提及AftabOS.com',
-    responseNote:'通过本网站收到的咨询通常在24小时内回复。',
-    waCtaEyebrow:'首选联系方式', waCtaHeading:'联系我们最快的方式是WhatsApp',
-    waCtaSub:'直接消息比表单更快。大多数咨询当天就能得到回复。可用英语、阿拉伯语、达里语或普什图语发送消息。',
-    waCtaBtn:'通过WhatsApp联系我们', orContact:'或通过下方邮件表单发送咨询',
-    footerTagline:'从迈阿密到迪拜，为您的企业构建数字未来。',
-    footerNav:'导航', footerLocations:'地点', footerCopy:'© 2026 AftabOS. 版权所有。', footerLang:'语言',
+    dir: 'ltr', short: '中文',
+    title: 'AftabOS：支撑您业务运转的软件',
+    navServices: '服务', navWork: '案例', navProcess: '流程', navAbout: '关于我们', navContact: '联系', navCta: '开始项目',
+    heroEyebrow: '软件工作室 · 迈阿密与迪拜',
+    heroH1a: '我们打造', heroH1b: '支撑您业务运转的软件。',
+    heroSub: 'ERP 系统、在线市场、商业应用与网站，按国际标准设计开发，支持达里语、普什图语和英语。',
+    heroCta1: '通过 WhatsApp 联系我们', heroCta2: '查看案例',
+    heroBadgeL: '已上线运行', heroBadgeN: '5 款产品',
+    toastT: '191 号账单已发送', toastS: 'WhatsApp · 刚刚',
+    statProducts: '上线产品', statLangs: '支持语言', statCities: '办公室：迈阿密与迪拜', statFounded: '成立年份',
+    p_tj: 'Toujarat', p_yg: 'Yagif', p_bc: 'Baazar Chawk',
+
+    svcEyebrow: '我们的服务', svcH2a: '只要您的业务需要，', svcH2b: '我们就能打造。',
+    svcSub: '从专业网站到完整的 ERP，我们根据贵公司的运作方式设计、开发、上线并持续支持软件。',
+    s1t: 'ERP 与运营系统', s1d: '采购、库存、会计与报表，整合在一个围绕您业务打造的系统中。',
+    s2t: '在线市场平台', s2d: '多语言平台，随时随地连接买家与卖家，可随业务扩展。',
+    s3t: '商业与移动应用', s3d: '店铺管理、收银、预约与客户应用，使用您团队熟悉的语言。',
+    s4t: '专业网站', s4d: '快速的多语言网站，赢得信任，把访客变成客户。',
+    s5t: 'AI 智能工具', s5d: 'WhatsApp 助手与流程自动化，让您的业务运转更智能。',
+    s6t: '网络安全与系统', s6d: '安全审计与加固，从底层构建安全的系统。',
+
+    workEyebrow: '精选案例', workH2a: '已上线的产品，', workH2b: '每天都在使用。', live: '运行中',
+    tjCat: '店铺管理应用',
+    tjDesc: '整个店铺尽在一屏：快速销售并通过 WhatsApp 发送账单、各仓库库存、欠款、进货到岸成本以及真实的月度利润。',
+    tjF1: 'WhatsApp 账单', tjF2: '多仓库库存', tjF3: '欠款与供应商', tjF4: '真实利润',
+    dyCat: '集团 ERP', dyDesc: '在一个平台上管理采购、货币兑换以及中国与中亚之间的货运。',
+    dyK1: '采购', dyK2: '兑换', dyK3: '货运',
+    ygCat: '停车平台', ygDesc: '业主看板、管理员工具以及实时查找和预订车位的客户应用。',
+    ygK1: '停车场', ygK2: '车位', ygK3: '使用率',
+    bcCat: '在线市场', bcDesc: '买卖和租赁车辆、房产、电子产品等，支持英语、达里语和普什图语。',
+    bcWholesale: '批发',
+    rzCat: '货运与物流', rzDesc: '为跨境货运公司提供货物追踪、仓储与会计管理。',
+    rzS1: '运输中', rzS2: '已送达',
+
+    procEyebrow: '合作流程', procH2a: '从想法到上线，', procH2b: '清晰透明。',
+    n1: '01', n2: '02', n3: '03', n4: '04',
+    st1t: '了解需求', st1d: '免费咨询，了解您的业务与目标。',
+    st2t: '方案设计', st2d: '清晰的方案、时间表和报价，界面由您确认。',
+    st3t: '开发实施', st3d: '按国际标准开发，每周都能看到进展。',
+    st4t: '上线与支持', st4d: '与您一起上线，并持续提供培训、更新与支持。',
+
+    whyEyebrow: 'AftabOS 的不同之处',
+    whyH2a: '美式工程标准，加上对', whyH2b: '您所在市场的真正理解。',
+    w1t: '美国训练的工程团队', w1d: '以美国领先软件公司的标准构建：安全、快速、可靠。',
+    w2t: '为您的市场而建', w2d: '围绕您的用户、您的语言以及当地真实的商业方式设计。',
+    w3t: '端到端交付', w3d: '架构、安全、上线与长期支持，我们负责整个生命周期。',
+
+    testEyebrow: '客户评价',
+    q1: '“AftabOS 为我们打造了一套系统，用达里语和普什图语追踪每一批货物，从中国仓库直到最终交付。它真实可用，而且很好用。”',
+    q1n: 'Najeeb Zhaman', q1r: 'RAZ 总经理',
+    q2: '“在使用 Yagif 之前，一切都记在纸上。现在每个预订、每个空位和每笔付款我都能在一个屏幕上看到。”',
+    q2n: 'Hussain', q2r: 'Yagif 停车运营专员',
+    q3: '“以前顾客要四处打听才能找到我们的摊位。现在他们在网上就能看到我们卖什么，来之前就先给我们发消息。”',
+    q3n: 'Mahmood', q3r: 'Baazar Chawk 市场商户',
+
+    ctaEyebrow: '免费咨询', ctaH2a: '准备好打造', ctaH2b: '非凡的产品了吗？',
+    ctaSub: '告诉我们您的业务如何运作。48 小时内，您将收到清晰的方案、时间表和报价。',
+    ctaWa: 'WhatsApp', ctaCall: '致电我们',
+    footLoc: '迈阿密与迪拜', footCopy: '© 2026 AftabOS. 保留所有权利。',
+    waMsg: '您好 AftabOS，我在 aftabos.com 看到你们，想为我的企业咨询一个项目。',
+
+    tjShop: 'Barakat Store', tjDate: '2026年12月2日 星期三', tjLang: 'English',
+    tjStock: '库存价值', tjWh: '仓库', tjShops: '店铺', tjSales: '今日销售', tj1sale: '1 笔销售',
+    tjMonth: '本月', tjProfit: '利润', tjOwe: '客户欠款', tj3c: '3 位客户', tjYouOwe: '您的欠款',
+    tjNew: '新销售', tjGold: '今日金价', tjUpd: '今天 08:13 更新', tjChange: '修改', tjK24: '24K', tjK22: '22K',
+    tjT1: '首页', tjT2: '库存', tjT3: '销售', tjT4: '资金', tjT5: '欠款',
+    tjK21: '21K', tjK18: '18K', tjK14: '14K', tjRates: '今日汇率', tjUsd: '1 美元兑阿富汗尼',
+    bcExplore: 'Explore Mandawi', bcH1: '发现全阿富汗', bcH2: '最好的交易', bcTag: '阿富汗本地商业中介',
+    bcC1: '车辆', bcC2: '房产', bcC3: '电子产品', bcC4: '珠宝', bcC5: '时尚与美妆', bcC6: '服务',
+    bcReq: '客户需求', bcReqSub: '看看大家想买什么，或发布您的需求。',
+    bcT1: '首页', bcT2: '浏览', bcT3: '出售', bcT4: '收藏', bcT5: '菜单',
+    bcRegT: '注册您的商家', bcRegD: '拥有自己的店铺页面，管理商品，触达全阿富汗成千上万的客户。', bcRegB: '查看套餐',
   },
 
   ar: {
-    dir:'rtl', flag:'🇸🇦', code:'العربية',
-    navServices:'الخدمات', navWork:'أعمالنا', navAbout:'من نحن', navContact:'اتصل', navCta:'اتصل بنا',
-    heroEyebrow:'استوديو برمجيات · ميامي ودبي', statProducts:'منتجات نشطة', statLangs:'لغات مدعومة', statCities:'مكاتب، ميامي ودبي', statFounded:'سنة التأسيس',
-    heroHeadline:'نبني البنية التحتية الرقمية لأعمالك',
-    heroSub:'نصمم ونبني برمجيات مخصصة للأعمال والشركات: أنظمة ERP، والأسواق الرقمية، وتطبيقات الأعمال والجوال، والمواقع الاحترافية، وفق المعايير العالمية.',
-    heroCta1:'استعرض أعمالنا', heroCta2:'تواصل معنا',
-    heroTrust:'ميامي، فلوريدا، الولايات المتحدة', heroTrust2:'دبي، الإمارات العربية المتحدة', heroTrust3:'تأسست 2024',
-    scrollLabel:'للأسفل',
-    servicesEyebrow:'خدماتنا', servicesHeading:'ماذا نبني',
-    servicesSub:'إذا كان عملك يحتاجه، فنحن نبنيه. من موقع احترافي إلى نظام ERP متكامل، نصمم ونبني ونطلق وندعم برمجيات مفصلة على طريقة عمل شركتك.',
-    s1title:'أنظمة ERP والعمليات', s1desc:'نظام ERP مخصص للتجارة والشحن واللوجستيات ومجموعات الأعمال المتعددة: المشتريات والمخزون والمحاسبة والتقارير في نظام واحد مبني حول عملياتك.',
-    s2title:'الأسواق الرقمية', s2desc:'منصات تجارة إلكترونية متعددة اللغات تربط المشترين والبائعين أينما كانوا. مبنية للتوسع، مبنية للمستخدمين الحقيقيين.',
-    s3title:'مواقع احترافية', s3desc:'مواقع وتطبيقات ويب سريعة ومتعددة اللغات للشركات والمطاعم ومتاجر التجزئة وشركات الخدمات، مصممة لكسب الثقة وتحويل الزوار إلى عملاء.',
-    s4title:'أدوات مدعومة بالذكاء الاصطناعي', s4desc:'أتمتة ذكية ومساعدون مدعومون بالذكاء الاصطناعي يساعدون الأعمال على العمل بذكاء أكبر. من وكلاء المعرفة على واتساب إلى أتمتة العمليات.',
-    s5title:'الأمن السيبراني والأنظمة', s5desc:'تدقيقات أمنية وتصميم سياسات RLS وتصليب التطبيقات للأعمال الرقمية. نبني أنظمة آمنة من الصفر.',
-    s6title:'تطبيقات الأعمال والجوال',
-    s6desc:'تطبيقات لإدارة المتاجر ونقاط البيع والمخزون والحجوزات والعملاء على الجوال والويب، باللغات التي يستخدمها فريقك وعملاؤك فعلاً.',
-    workEyebrow:'أعمال مختارة', workHeading:'مشاريعنا',
-    workSub:'منتجات صممناها وبنيناها وأطلقناها، الأحدث أولاً.',
-    p1name:'Yagif', p1desc:'منصة متكاملة لإدارة مواقف السيارات تشمل لوحة تحكم للملاك لمتابعة مواقف متعددة، وواجهة للمشغلين لإدارة العمليات اليومية، وتطبيق للعملاء لحجز وإيجاد أقرب المواقف.', p1status:'نشط',
-    p2name:'بازار چوک', p2desc:'سوق ثلاثي اللغة (الإنجليزية والدارية والبشتونية) لشراء وبيع واستئجار السيارات والعقارات والإلكترونيات والمجوهرات والأزياء والخدمات، مع طلبات العملاء وسوق جملة مخصص للتجار.', p2status:'مباشر',
-    p3name:'راه أبريشم ژمان (RAZ)', p3desc:'نظام إدارة الشحن واللوجستيات لمشغل بضائع عابرة للحدود يدير مسارات عبر الصين وآسيا الوسطى. يغطي تتبع الشحنات وعمليات المستودعات والمحاسبة وواجهات الموظفين بالدارية والبشتونية.', p3status:'مباشر',
-    p4name:'DEyi', p4desc:'نظام ERP مؤسسي متعدد الأعمال يدير ثلاث عمليات على منصة واحدة: المشتريات التجارية، وصرف العملات، وشحن البضائع بين الصين وآسيا الوسطى، مع محاسبة وتقارير مشتركة لجميع وحدات الأعمال.', p4status:'نشط',
-    p5name:'Toujarat', p5desc:'تطبيق لإدارة المتاجر يضع العمل كله في شاشة واحدة: مبيعات سريعة مع إرسال الفواتير عبر واتساب، والمخزون في كل مستودع ومتجر ومركبة، وديون العملاء والموردين، والواردات بكامل تكلفتها، والربح الحقيقي لكل شهر. بالدارية والبشتونية والإنجليزية.', p5status:'نشط',
-    whyEyebrow:'لماذا تختارنا', whyHeading:'ما يميز AftabOS',
-    whySub:'انضباط هندسي أمريكي، مقترن بفهم حقيقي للأسواق التي يعمل فيها عملاؤنا.',
-    w1num:'01', w1title:'هندسة مدربة أمريكياً', w1desc:'تأسست وتُقاد من قبل عالم حاسوب مدرب في الولايات المتحدة، حاصل على مرتبة الشرف بامتياز من جامعة باري في ميامي، مدرب وفق معايير وادي السيليكون ويبني للأعمال حول العالم.',
-    w2num:'02', w2title:'مبني لسوقك', w2desc:'كل منتج مصمم حول مستخدميك ولغاتك وواقع أعمالك. نسلّم بخمس لغات ونصمم وفق الطريقة التي يعمل بها الناس فعلاً.',
-    w3num:'03', w3title:'تسليم شامل', w3desc:'من الهندسة المعمارية للأنظمة والتدقيق الأمني إلى النشر والدعم طويل الأمد، نملك الدورة الكاملة لكل منتج نبنيه.',
-    founderLabel:'عن المؤسس', founderName:'آفتاب عالم مسجدي', founderTitle:'المؤسس والقائد التقني',
-    founderBio:'أسس آفتاب عالم مسجدي AftabOS بعد إتمام درجة البكالوريوس في علوم الحاسوب بمرتبة الشرف بامتياز من جامعة باري في ميامي، فلوريدا، حيث حصل على منحة Stamps، أعلى تكريم في الجامعة. مدرب في الذكاء الاصطناعي والأمن السيبراني وهندسة الأنظمة الكاملة، يبني آفتاب برمجيات بمستوى مؤسسي للأعمال التي طالما افتقرت إلى التكنولوجيا الحديثة، من شركات الشحن إلى الأسواق الرقمية. تعمل AftabOS من ميامي ودبي، جامعة بين الانضباط الهندسي الأمريكي والمعرفة العميقة بالأسواق الناشئة.',
-    founderCred:'منحة Stamps · جامعة باري ميامي · بمرتبة الشرف بامتياز',
-    testEyebrow:'ما يقوله عملاؤنا', testHeading:'موثوق به من قِبل الأعمال النامية',
-    testSub:'من شبكات الشحن ومواقف السيارات إلى المطاعم والأسواق الرقمية. تثق الأعمال في AftabOS لبناء البرمجيات التي تعمل عليها كل يوم.',
-    t1quote:'أتولى العمليات اليومية في أحد مواقف السيارات. قبل Yagif كان كل شيء يُسجَّل يدوياً وكان من السهل تفويت أشياء أو الخلط في سجلات الدفع. الآن أستطيع رؤية جميع الحجوزات والأماكن المشغولة وإدارة المدفوعات من شاشة واحدة. لقد جعل العمل أبسط بشكل حقيقي.',
-    t1name:'حسين', t1role:'وكيل عمليات مواقف السيارات، Yagif',
-    t2quote:'ننقل البضائع عبر الصين وكازاخستان كل أسبوع، وكان تتبع كل شيء يعيش في ذهن شخص ما، وليس على الورق. بنى لنا Aftab نظاماً يتتبع كل شحنة من مستودع الصين إلى التسليم النهائي، ويدير محاسبتنا، ويعمل بالطريقة التي يفكر بها موظفونا فعلاً، بالدارية والبشتونية، وليس بالإنجليزية فقط. إنه حقيقي ويعمل.',
-    t2name:'نجيب ژمان', t2role:'المدير العام، راه أبريشم ژمان (RAZ) للشحن واللوجستيات',
-    t3quote:'نبيع من كشك في بازار تقليدي وكان الزبائن يجدوننا بالسؤال. مع Baazar Chawk أصبحنا مدرجين على الإنترنت بالدارية والبشتونية، يستطيع الناس رؤية ما نعرضه ومراسلتنا قبل المجيء. أحضر لنا مشترين لم نكن لنصل إليهم بمفردنا.',
-    t3name:'محمود', t3role:'تاجر بازار، Baazar Chawk',
-    contactEyebrow:'اعمل معنا', contactHeading:'هل أنت مستعد لبناء شيء استثنائي؟',
-    contactSub:'سواء كنت بحاجة إلى نظام ERP أو سوق رقمية أو موقع تجاري عالمي المستوى، دعنا نتحدث. نعمل مع عملاء في الولايات المتحدة والخليج وحول العالم.',
-    fNameLabel:'الاسم الكامل', fNamePlaceholder:'اسمك الكامل',
-    fCompanyLabel:'اسم الشركة', fCompanyPlaceholder:'شركتك أو مؤسستك',
-    fEmailLabel:'عنوان البريد الإلكتروني', fEmailPlaceholder:'بريدك الإلكتروني',
-    fPhoneLabel:'الهاتف / واتساب (اختياري)', fPhonePlaceholder:'رقم دولي',
-    fServiceLabel:'الخدمة المطلوبة', fServiceDefault:'اختر خدمة...',
-    fService1:'نظام ERP والخدمات اللوجستية', fService2:'السوق الرقمية', fService3:'موقع تجاري',
-    fService4:'أدوات الذكاء الاصطناعي والأتمتة', fService5:'الأمن السيبراني', fService6:'أخرى / غير متأكد',
-    fService7:'تطبيق أعمال أو جوال',
-    fMessageLabel:'أخبرنا عما تبنيه', fMessagePlaceholder:'صف مشروعك والجدول الزمني وأي متطلبات محددة...',
-    fSubmit:'إرسال عبر واتساب', fSuccessTitle:'جارٍ فتح واتساب',
-    fSuccessMsg:'شكراً لك، {name}. يتم فتح واتساب مع رسالتك جاهزة، فقط اضغط إرسال. سنرد في أقرب وقت.',
-    fErrRequired:'هذا الحقل مطلوب', fErrEmail:'يرجى إدخال عنوان بريد إلكتروني صحيح', fErrService:'يرجى اختيار خدمة',
-    contactInfoTitle:'تواصل مباشرة',
-    labelEmail:'البريد الإلكتروني', labelPhone:'الهاتف', labelWhatsApp:'واتساب', labelMiami:'مكتب ميامي', labelDubai:'مكتب دبي',
-    waNote:'راسلنا على واتساب، يرجى ذكر AftabOS.com في رسالتك الأولى',
-    responseNote:'يتم الرد على الاستفسارات الواردة عبر هذا الموقع عادةً خلال 24 ساعة.',
-    waCtaEyebrow:'طريقة التواصل المفضلة', waCtaHeading:'أسرع طريقة للتواصل معنا هي واتساب',
-    waCtaSub:'الرسالة المباشرة أسرع من النموذج. تُجاب معظم الاستفسارات في نفس اليوم. أرسل رسالتك بالإنجليزية أو العربية أو الدارية أو البشتونية.',
-    waCtaBtn:'راسلنا على واتساب', orContact:'أو أرسل استفساراً عبر النموذج أدناه',
-    footerTagline:'نهندس المستقبل الرقمي لأعمالك، من ميامي إلى دبي.',
-    footerNav:'التنقل', footerLocations:'المواقع', footerCopy:'© 2026 AftabOS. جميع الحقوق محفوظة.', footerLang:'اللغة',
+    dir: 'rtl', short: 'ع',
+    title: 'AftabOS: البرمجيات التي تُدار بها أعمالك',
+    navServices: 'خدماتنا', navWork: 'أعمالنا', navProcess: 'آلية العمل', navAbout: 'من نحن', navContact: 'تواصل', navCta: 'ابدأ مشروعك',
+    heroEyebrow: 'استوديو برمجيات · ميامي ودبي',
+    heroH1a: 'نبني البرمجيات', heroH1b: 'التي تُدار بها أعمالك.',
+    heroSub: 'أنظمة ERP، وأسواق إلكترونية، وتطبيقات أعمال، ومواقع إلكترونية، مصممة وفق المعايير العالمية وبالدارية والبشتو والإنجليزية.',
+    heroCta1: 'راسلنا عبر واتساب', heroCta2: 'شاهد أعمالنا',
+    heroBadgeL: 'قيد التشغيل الفعلي', heroBadgeN: '5 منتجات',
+    toastT: 'تم إرسال الفاتورة رقم 191', toastS: 'واتساب · الآن',
+    statProducts: 'منتجات قيد التشغيل', statLangs: 'لغات ندعمها', statCities: 'مكتبان، ميامي ودبي', statFounded: 'سنة التأسيس',
+    p_tj: 'Toujarat', p_yg: 'Yagif', p_bc: 'Baazar Chawk',
+
+    svcEyebrow: 'ما نبنيه', svcH2a: 'إذا كانت أعمالك تحتاجه،', svcH2b: 'فنحن نبنيه.',
+    svcSub: 'من موقع إلكتروني احترافي إلى نظام ERP متكامل، نصمم البرمجيات ونبنيها ونطلقها وندعمها وفق طريقة عمل شركتك.',
+    s1t: 'أنظمة ERP والعمليات', s1d: 'المشتريات والمخزون والمحاسبة والتقارير في نظام واحد مبني حول عملياتك.',
+    s2t: 'الأسواق الإلكترونية', s2d: 'منصات متعددة اللغات تربط المشترين بالبائعين أينما كانوا، وجاهزة للنمو.',
+    s3t: 'تطبيقات الأعمال والجوال', s3d: 'تطبيقات لإدارة المتاجر ونقاط البيع والحجوزات والعملاء، باللغات التي يستخدمها فريقك.',
+    s4t: 'مواقع إلكترونية احترافية', s4d: 'مواقع سريعة ومتعددة اللغات تكسب الثقة وتحوّل الزوار إلى عملاء.',
+    s5t: 'أدوات الذكاء الاصطناعي', s5d: 'مساعدون عبر واتساب وأتمتة للعمليات تساعد أعمالك على العمل بذكاء أكبر.',
+    s6t: 'الأمن السيبراني والأنظمة', s6d: 'تدقيق أمني وتحصين للأنظمة، وأمان مبني من الأساس.',
+
+    workEyebrow: 'أعمال مختارة', workH2a: 'منتجات قيد التشغيل،', workH2b: 'تُستخدم كل يوم.', live: 'يعمل',
+    tjCat: 'تطبيق لإدارة المتاجر',
+    tjDesc: 'المتجر بأكمله في شاشة واحدة: مبيعات سريعة مع إرسال الفواتير عبر واتساب، ومخزون كل مستودع، والديون، وتكلفة الاستيراد الكاملة، والربح الشهري الحقيقي.',
+    tjF1: 'فواتير عبر واتساب', tjF2: 'كل المستودعات', tjF3: 'الديون والموردون', tjF4: 'ربح حقيقي',
+    dyCat: 'نظام ERP للمجموعات', dyDesc: 'المشتريات وصرف العملات والشحن بين الصين وآسيا الوسطى، على منصة واحدة.',
+    dyK1: 'المشتريات', dyK2: 'الصرافة', dyK3: 'الشحن',
+    ygCat: 'منصة مواقف', ygDesc: 'لوحات تحكم للمالكين، وأدوات للموظفين، وتطبيق للعملاء للعثور على المواقف وحجزها مباشرة.',
+    ygK1: 'المواقف', ygK2: 'الأماكن', ygK3: 'الإشغال',
+    bcCat: 'سوق إلكتروني', bcDesc: 'بيع وشراء وتأجير المركبات والعقارات والإلكترونيات وغيرها، بالإنجليزية والدارية والبشتو.',
+    bcWholesale: 'الجملة',
+    rzCat: 'الشحن والخدمات اللوجستية', rzDesc: 'تتبع الشحنات وإدارة المستودعات والمحاسبة لشركة شحن عابرة للحدود.',
+    rzS1: 'في الطريق', rzS2: 'تم التسليم',
+
+    procEyebrow: 'آلية عملنا', procH2a: 'من الفكرة إلى الإطلاق،', procH2b: 'بوضوح.',
+    n1: '01', n2: '02', n3: '03', n4: '04',
+    st1t: 'الاستكشاف', st1d: 'استشارة مجانية لفهم أعمالك وأهدافك.',
+    st2t: 'التصميم', st2d: 'خطة وجدول زمني وسعر واضح، مع شاشات توافق عليها.',
+    st3t: 'البناء', st3d: 'تطوير وفق المعايير العالمية، مع تقدم تراه كل أسبوع.',
+    st4t: 'الإطلاق والدعم', st4d: 'نطلق معك ونبقى بجانبك للتدريب والتحديثات والدعم.',
+
+    whyEyebrow: 'ما يميز AftabOS',
+    whyH2a: 'انضباط هندسي أمريكي، مع فهم حقيقي', whyH2b: 'لسوقك.',
+    w1t: 'هندسة بتدريب أمريكي', w1d: 'مبنية بمعايير كبرى شركات البرمجيات الأمريكية: آمنة وسريعة وموثوقة.',
+    w2t: 'مصممة لسوقك', w2d: 'مصممة حول مستخدميك ولغاتك وطريقة العمل الفعلية في سوقك.',
+    w3t: 'تنفيذ متكامل', w3d: 'البنية والأمان والإطلاق والدعم طويل الأمد. نتولى دورة حياة المنتج كاملة.',
+
+    testEyebrow: 'آراء عملائنا',
+    q1: '«بنت لنا AftabOS نظامًا يتتبع كل شحنة من مستودع الصين حتى التسليم النهائي، بالدارية والبشتو. إنه حقيقي ويعمل بكفاءة.»',
+    q1n: 'نجيب ژمان', q1r: 'المدير العام، RAZ',
+    q2: '«قبل Yagif كان كل شيء على الورق. الآن أرى كل حجز وكل مكان شاغر وكل دفعة على شاشة واحدة.»',
+    q2n: 'حسين', q2r: 'مسؤول تشغيل المواقف، Yagif',
+    q3: '«كان العملاء يجدون محلنا بالسؤال هنا وهناك. الآن يرون ما نبيعه عبر الإنترنت ويراسلوننا قبل أن يأتوا.»',
+    q3n: 'محمود', q3r: 'تاجر في السوق، Baazar Chawk',
+
+    ctaEyebrow: 'استشارة مجانية', ctaH2a: 'هل أنت مستعد لبناء شيء', ctaH2b: 'استثنائي؟',
+    ctaSub: 'أخبرنا كيف تعمل أعمالك. خلال 48 ساعة تحصل على خطة واضحة وجدول زمني وسعر.',
+    ctaWa: 'واتساب', ctaCall: 'اتصل بنا',
+    footLoc: 'ميامي ودبي', footCopy: '© 2026 AftabOS. جميع الحقوق محفوظة.',
+    waMsg: 'مرحبًا AftabOS، وجدت موقع aftabos.com وأرغب في مناقشة مشروع لأعمالي.',
+
+    tjShop: 'متجر بركات', tjDate: 'الأربعاء، 2 ديسمبر 2026', tjLang: 'English',
+    tjStock: 'قيمة المخزون', tjWh: 'المستودع', tjShops: 'المتاجر', tjSales: 'مبيعات اليوم', tj1sale: 'عملية بيع واحدة',
+    tjMonth: 'هذا الشهر', tjProfit: 'الربح', tjOwe: 'ديون العملاء', tj3c: '3 عملاء', tjYouOwe: 'عليك',
+    tjNew: 'بيع جديد', tjGold: 'سعر الذهب اليوم', tjUpd: 'حُدّث اليوم 08:13', tjChange: 'تعديل', tjK24: 'عيار 24', tjK22: 'عيار 22',
+    tjT1: 'الرئيسية', tjT2: 'المخزون', tjT3: 'المبيعات', tjT4: 'المال', tjT5: 'الديون',
+    tjK21: 'عيار 21', tjK18: 'عيار 18', tjK14: 'عيار 14', tjRates: 'أسعار اليوم', tjUsd: '1 دولار بالأفغاني',
+    bcExplore: 'استكشف المندوي', bcH1: 'اكتشف أفضل الصفقات', bcH2: 'في جميع أنحاء أفغانستان', bcTag: 'الوسيط التجاري المحلي في أفغانستان',
+    bcC1: 'مركبات', bcC2: 'عقارات', bcC3: 'إلكترونيات', bcC4: 'مجوهرات', bcC5: 'أزياء وتجميل', bcC6: 'خدمات',
+    bcReq: 'طلبات العملاء', bcReqSub: 'شاهد ما يريد الناس شراءه، أو انشر طلبك.',
+    bcT1: 'الرئيسية', bcT2: 'تصفح', bcT3: 'بيع', bcT4: 'المحفوظ', bcT5: 'القائمة',
+    bcRegT: 'سجّل نشاطك التجاري', bcRegD: 'احصل على صفحة متجرك، وأدر إعلاناتك، وصل إلى آلاف العملاء في أنحاء أفغانستان.', bcRegB: 'عرض الباقات',
   },
 };
 
 /* ══════════════════════════════════════
    LANGUAGE
 ══════════════════════════════════════ */
-let currentLang = localStorage.getItem('aftabos-lang') || 'en';
+function storedLang() {
+  try { return localStorage.getItem('aftabos-lang'); } catch (e) { return null; }
+}
+let currentLang = storedLang() || 'en';
 
 function applyLanguage(lang) {
   if (!T[lang]) lang = 'en';
   currentLang = lang;
-  localStorage.setItem('aftabos-lang', lang);
+  try { localStorage.setItem('aftabos-lang', lang); } catch (e) { /* private mode */ }
   const t = T[lang];
 
-  document.documentElement.lang = { fa:'fa', ps:'ps', ar:'ar', zh:'zh' }[lang] || 'en';
+  document.documentElement.lang = lang;
   document.documentElement.dir = t.dir;
+  if (t.title) document.title = t.title;
 
   document.querySelectorAll('[data-t]').forEach(el => {
-    const key = el.getAttribute('data-t');
-    if (t[key] !== undefined) {
-      if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') el.placeholder = t[key];
-      else el.textContent = t[key];
-    }
+    const v = t[el.getAttribute('data-t')];
+    if (v !== undefined) el.textContent = v;
   });
 
-  document.querySelectorAll('[data-t-select]').forEach(el => {
-    const keys = el.getAttribute('data-t-select').split(',');
-    el.querySelectorAll('option').forEach((opt, i) => {
-      if (keys[i] && t[keys[i]] !== undefined) opt.textContent = t[keys[i]];
-    });
+  document.querySelectorAll('.lang-opt[data-lang]').forEach(b => {
+    const on = b.getAttribute('data-lang') === lang;
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-pressed', String(on));
   });
+  const more = document.querySelector('.lang-more-btn');
+  const code = document.querySelector('.lang-more-code');
+  const extra = lang === 'zh' || lang === 'ar';
+  if (more) more.classList.toggle('active', extra);
+  if (code) code.textContent = extra ? t.short : '';
 
-  document.querySelectorAll('[data-tp]').forEach(el => {
-    const key = el.getAttribute('data-tp');
-    if (t[key] !== undefined) el.placeholder = t[key];
-  });
-
-  document.querySelectorAll('.lang-display').forEach(el => {
-    el.textContent = `${t.flag} ${t.code}`;
-  });
-
-  document.querySelectorAll('.lang-option').forEach(opt => {
-    opt.classList.toggle('active', opt.getAttribute('data-lang') === lang);
-  });
+  const waHref = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(t.waMsg)}`;
+  document.querySelectorAll('[data-wa]').forEach(a => { a.href = waHref; });
 }
 
-/* ══════════════════════════════════════
-   NAV SCROLL
-══════════════════════════════════════ */
-function initNav() {
-  const nav = document.getElementById('nav');
-  const update = () => nav.classList.toggle('scrolled', window.scrollY > 24);
-  window.addEventListener('scroll', update, { passive: true });
-  update();
+function initLang() {
+  const wrap = document.querySelector('.lang-more');
+  const moreBtn = document.querySelector('.lang-more-btn');
+  document.querySelectorAll('.lang-opt[data-lang]').forEach(b => {
+    b.addEventListener('click', () => {
+      applyLanguage(b.getAttribute('data-lang'));
+      if (wrap) { wrap.classList.remove('open'); moreBtn.setAttribute('aria-expanded', 'false'); }
+    });
+  });
+  if (moreBtn) {
+    moreBtn.addEventListener('click', e => {
+      e.stopPropagation();
+      const open = wrap.classList.toggle('open');
+      moreBtn.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('click', e => {
+      if (!wrap.contains(e.target)) { wrap.classList.remove('open'); moreBtn.setAttribute('aria-expanded', 'false'); }
+    });
+  }
 }
 
 /* ══════════════════════════════════════
    MOBILE MENU
 ══════════════════════════════════════ */
-function initMobileMenu() {
-  const btn     = document.getElementById('hamburger');
-  const menu    = document.getElementById('mobile-menu');
-  const overlay = document.getElementById('menu-overlay');
+function initMenu() {
+  const btn = document.getElementById('burger');
+  const menu = document.getElementById('mobile-menu');
   if (!btn || !menu) return;
-
-  function open() {
-    btn.classList.add('open');
-    menu.classList.add('open');
-    overlay.classList.add('open');
-    btn.setAttribute('aria-expanded', 'true');
-    document.body.style.overflow = 'hidden';
-  }
-  function close() {
-    btn.classList.remove('open');
-    menu.classList.remove('open');
-    overlay.classList.remove('open');
-    btn.setAttribute('aria-expanded', 'false');
-    document.body.style.overflow = '';
-  }
-
-  btn.addEventListener('click', () => btn.classList.contains('open') ? close() : open());
-  overlay.addEventListener('click', close);
-  menu.querySelectorAll('.mob-link, .mob-cta').forEach(a => a.addEventListener('click', close));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  const set = open => { menu.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', () => set(!menu.classList.contains('open')));
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => set(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
 }
 
 /* ══════════════════════════════════════
-   LANG SWITCHER
+   TOUJARAT PHONE (reuse the hero screen in the feature card)
 ══════════════════════════════════════ */
-function initLangSwitcher() {
-  document.querySelectorAll('.lang-switcher').forEach(sw => {
-    const btn = sw.querySelector('[data-lang-toggle]');
-    btn.addEventListener('click', e => {
-      e.stopPropagation();
-      const isOpen = sw.classList.toggle('open');
-      btn.setAttribute('aria-expanded', String(isOpen));
-    });
-  });
-  document.querySelectorAll('.lang-option').forEach(opt => {
-    opt.addEventListener('click', () => {
-      applyLanguage(opt.getAttribute('data-lang'));
-      closeAll();
-    });
-  });
-  function closeAll() {
-    document.querySelectorAll('.lang-switcher.open').forEach(s => {
-      s.classList.remove('open');
-      s.querySelector('[data-lang-toggle]').setAttribute('aria-expanded', 'false');
-    });
-  }
-  document.addEventListener('click', closeAll);
+function initFeaturePhone() {
+  const src = document.querySelector('[data-tj-src]');
+  const dest = document.querySelector('[data-tj-dest]');
+  if (!src || !dest) return;
+  const clone = src.cloneNode(true);
+  clone.removeAttribute('data-tj-src');
+  clone.classList.remove('phone-front');
+  dest.appendChild(clone);
 }
 
 /* ══════════════════════════════════════
-   SCROLL REVEAL
+   SCROLL REVEAL + COUNT-UP
 ══════════════════════════════════════ */
-function initScrollReveal() {
-  if (!('IntersectionObserver' in window)) {
-    document.documentElement.classList.add('no-io');
-    return;
-  }
-  document.querySelectorAll('.bento, .projects, .pillars, .testimonials').forEach(group => {
-    group.querySelectorAll('.reveal').forEach((el, i) => {
-      el.style.transitionDelay = `${Math.min(i, 5) * 70}ms`;
-    });
+function initReveal() {
+  if (!('IntersectionObserver' in window)) { document.documentElement.classList.add('no-io'); return; }
+  document.querySelectorAll('.svc-grid, .proj-grid, .steps, .quotes').forEach(g => {
+    g.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = `${Math.min(i, 5) * 70}ms`; });
   });
   const io = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        e.target.classList.add('visible');
-        io.unobserve(e.target);
-      }
-    });
-  }, { threshold: 0.08, rootMargin: '0px 0px -8% 0px' });
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.08, rootMargin: '0px 0px -6% 0px' });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 }
 
-/* ══════════════════════════════════════
-   COUNT-UP (hero facts)
-══════════════════════════════════════ */
 function initCountUp() {
   const els = document.querySelectorAll('[data-count]');
   if (!els.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   els.forEach(el => {
     const target = parseInt(el.getAttribute('data-count'), 10);
-    const start = performance.now() + 700;
-    const dur = 1100;
+    const start = performance.now() + 600;
+    const dur = 1000;
     el.textContent = '0';
     function step(now) {
       const p = Math.min(Math.max((now - start) / dur, 0), 1);
-      const eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = String(Math.round(eased * target));
+      el.textContent = String(Math.round((1 - Math.pow(1 - p, 3)) * target));
       if (p < 1) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
@@ -491,105 +503,13 @@ function initCountUp() {
 }
 
 /* ══════════════════════════════════════
-   PRODUCT MOCK: parking lot grid
-══════════════════════════════════════ */
-function initLotMock() {
-  const lot = document.querySelector('[data-lot]');
-  if (!lot) return;
-  const pattern = '1101110110111011011010110111001011011101101110110101';
-  const frag = document.createDocumentFragment();
-  for (let i = 0; i < 48; i++) {
-    const cell = document.createElement('i');
-    if (pattern[i] === '1') cell.className = i % 11 === 0 ? 'hot' : 'on';
-    frag.appendChild(cell);
-  }
-  lot.appendChild(frag);
-}
-
-/* ══════════════════════════════════════
-   CONTACT FORM
-══════════════════════════════════════ */
-function initForm() {
-  const form = document.getElementById('contact-form');
-  if (!form) return;
-
-  function showErr(el, errEl, key) {
-    el.classList.add('error');
-    const t = T[currentLang] || T.en;
-    errEl.textContent = t[key] || T.en[key];
-    errEl.classList.add('visible');
-  }
-  function clearErr(el, errEl) {
-    el.classList.remove('error');
-    errEl.classList.remove('visible');
-  }
-
-  ['f-name','f-company','f-email','f-service','f-message'].forEach(id => {
-    const el = document.getElementById(id);
-    if (el) el.addEventListener('input', () => clearErr(el, document.getElementById(id+'-err')));
-  });
-
-  form.addEventListener('submit', e => {
-    e.preventDefault();
-    const t = T[currentLang] || T.en;
-    let valid = true;
-
-    const name    = document.getElementById('f-name');
-    const company = document.getElementById('f-company');
-    const email   = document.getElementById('f-email');
-    const service = document.getElementById('f-service');
-    const message = document.getElementById('f-message');
-
-    if (!name.value.trim())    { showErr(name,    document.getElementById('f-name-err'),    'fErrRequired'); valid=false; }
-    else clearErr(name,    document.getElementById('f-name-err'));
-    if (!company.value.trim()) { showErr(company, document.getElementById('f-company-err'), 'fErrRequired'); valid=false; }
-    else clearErr(company, document.getElementById('f-company-err'));
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim())) {
-      showErr(email, document.getElementById('f-email-err'), email.value.trim() ? 'fErrEmail' : 'fErrRequired'); valid=false;
-    } else clearErr(email, document.getElementById('f-email-err'));
-    if (!service.value)        { showErr(service, document.getElementById('f-service-err'), 'fErrService'); valid=false; }
-    else clearErr(service, document.getElementById('f-service-err'));
-    if (!message.value.trim()) { showErr(message, document.getElementById('f-message-err'), 'fErrRequired'); valid=false; }
-    else clearErr(message, document.getElementById('f-message-err'));
-
-    if (!valid) return;
-
-    const phone = (document.getElementById('f-phone') || {}).value || '';
-    const waText = encodeURIComponent([
-      `*AftabOS Inquiry*`,
-      `Name: ${name.value.trim()}`,
-      `Company: ${company.value.trim()}`,
-      `Email: ${email.value.trim()}`,
-      `Phone: ${phone || 'Not provided'}`,
-      `Service: ${service.options[service.selectedIndex].text}`,
-      ``,
-      `Message:`,
-      message.value.trim(),
-      ``,
-      `_Sent via AftabOS.com_`,
-    ].join('\n'));
-
-    window.open(`https://wa.me/971556100867?text=${waText}`, '_blank');
-
-    const successMsg = (t.fSuccessMsg || T.en.fSuccessMsg).replace('{name}', name.value.trim());
-    const successEl  = document.getElementById('form-success');
-    const successTxt = document.getElementById('form-success-msg');
-    if (successTxt) successTxt.textContent = successMsg;
-    if (successEl)  successEl.classList.add('visible');
-    form.style.display = 'none';
-  });
-}
-
-/* ══════════════════════════════════════
    INIT
 ══════════════════════════════════════ */
 document.addEventListener('DOMContentLoaded', () => {
+  initFeaturePhone();
   applyLanguage(currentLang);
-  initNav();
-  initMobileMenu();
-  initLangSwitcher();
-  initScrollReveal();
+  initLang();
+  initMenu();
+  initReveal();
   initCountUp();
-  initLotMock();
-  initForm();
 });
