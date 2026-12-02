@@ -157,7 +157,9 @@ html[dir="rtl"] .btn-glass:hover .arr { transform: scaleX(-1) translateX(3px); }
 }
 html[dir="rtl"] .nav { padding: 10px 22px 10px 10px; }
 .logo { display: inline-flex; align-items: center; gap: .6rem; font-family: 'Inter Tight', 'Inter', sans-serif; font-size: 1.22rem; font-weight: 600; letter-spacing: -.02em; color: var(--ink); }
-.logo-word b { font-weight: 600; color: var(--bronze); }
+.logo-word { font-weight: 700; letter-spacing: -.035em; }
+.logo-word b { font-weight: 700; background: linear-gradient(100deg, #F2A23A, #DE7A25); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.logo-mark { width: 34px; height: 34px; flex: none; margin-inline-end: -2px; }
 .logo-sun {
   width: 18px; height: 18px; border-radius: 50%;
   background: radial-gradient(circle at 35% 32%, #F6D49A, #D59A4E 60%, #B97A33);
